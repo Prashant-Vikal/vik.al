@@ -190,17 +190,69 @@
   /* --- Rail index -------------------------------------------------------- */
   /* Marks the section you are actually reading, not the one you scrolled past. */
 
-  var navLinks = document.querySelectorAll(".rail-nav a");
+  // var navLinks = document.querySelectorAll(".rail-nav a");
+  // var sections = [];
+
+  // Array.prototype.forEach.call(navLinks, function (link) {
+  //   var section = document.querySelector(link.getAttribute("href"));
+  //   if (section) sections.push({ link: link, section: section });
+  // });
+
+  // function setCurrent(link) {
+  //   sections.forEach(function (pair) {
+  //     if (pair.link === link) {
+  //       pair.link.setAttribute("aria-current", "true");
+  //     } else {
+  //       pair.link.removeAttribute("aria-current");
+  //     }
+  //   });
+  // }
+
+  // if (sections.length && "IntersectionObserver" in window) {
+  //   var visible = new Map();
+
+  //   var spy = new IntersectionObserver(function (entries) {
+  //     entries.forEach(function (entry) {
+  //       if (entry.isIntersecting) {
+  //         visible.set(entry.target, entry.intersectionRatio);
+  //       } else {
+  //         visible.delete(entry.target);
+  //       }
+  //     });
+
+  //     var best = null;
+  //     var bestTop = Infinity;
+  //     visible.forEach(function (ratio, el) {
+  //       var top = el.getBoundingClientRect().top;
+  //       if (top < bestTop) { bestTop = top; best = el; }
+  //     });
+
+  //     if (best) {
+  //       var match = sections.filter(function (p) { return p.section === best; })[0];
+  //       if (match) setCurrent(match.link);
+  //     }
+  //   }, { rootMargin: "-20% 0px -55% 0px", threshold: 0 });
+
+  //   sections.forEach(function (pair) { spy.observe(pair.section); });
+  // }
+
+  /* --- Top nav spy ------------------------------------------------------- */
+  /* Marks the section you are reading, ignores external links, and handles
+     the top hero and short bottom footer cleanly. */
+
+  var navLinks = document.querySelectorAll(".top-nav a");
   var sections = [];
 
   Array.prototype.forEach.call(navLinks, function (link) {
-    var section = document.querySelector(link.getAttribute("href"));
+    var href = link.getAttribute("href");
+    if (!href || href.charAt(0) !== "#") return;
+    var section = document.querySelector(href);
     if (section) sections.push({ link: link, section: section });
   });
 
-  function setCurrent(link) {
+  function setCurrent(activeLink) {
     sections.forEach(function (pair) {
-      if (pair.link === link) {
+      if (pair.link === activeLink) {
         pair.link.setAttribute("aria-current", "true");
       } else {
         pair.link.removeAttribute("aria-current");
@@ -211,14 +263,18 @@
   if (sections.length && "IntersectionObserver" in window) {
     var visible = new Map();
 
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          visible.set(entry.target, entry.intersectionRatio);
-        } else {
-          visible.delete(entry.target);
-        }
-      });
+    function updateNav() {
+      /* At the very top (Opening statement), clear active nav underline. */
+      if (window.scrollY < 120) {
+        setCurrent(null);
+        return;
+      }
+
+      /* Near the bottom of the page, highlight the last tracked section. */
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        setCurrent(sections[sections.length - 1].link);
+        return;
+      }
 
       var best = null;
       var bestTop = Infinity;
@@ -231,9 +287,21 @@
         var match = sections.filter(function (p) { return p.section === best; })[0];
         if (match) setCurrent(match.link);
       }
-    }, { rootMargin: "-20% 0px -55% 0px", threshold: 0 });
+    }
+
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          visible.set(entry.target, entry.intersectionRatio);
+        } else {
+          visible.delete(entry.target);
+        }
+      });
+      updateNav();
+    }, { rootMargin: "-15% 0px -55% 0px", threshold: 0 });
 
     sections.forEach(function (pair) { spy.observe(pair.section); });
+    window.addEventListener("scroll", updateNav, { passive: true });
   }
 
   /* --- Theme ------------------------------------------------------------- */
