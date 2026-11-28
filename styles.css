@@ -114,7 +114,8 @@
   --warn:        light-dark(#736d61, #918b7c);
   --signal-soft: light-dark(rgba(191, 63, 24, 0.10), rgba(255, 106, 61, 0.12));
 
-  --rail-w: 15rem;
+  /* --rail-w: 15rem; */
+  --nav-h: 5.5rem;
   --pad: clamp(1.25rem, 4vw, 4rem);
   --maxw: 68rem;
 
