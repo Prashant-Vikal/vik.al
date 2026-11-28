@@ -269,6 +269,47 @@ guides { display: none; }
 
 /* --- 5. Rail ------------------------------------------------------------- */
 /* A fixed index on desktop; a compact bar on small screens. */
+.topbar {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-inner {
+  max-width: calc(var(--maxw) + var(--pad) * 2);
+  margin-inline: auto;
+  padding: .7rem var(--pad);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem 1rem;
+}
+
+.wordmark {
+  order: 1;
+  margin-right: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-family: var(--mono);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+}
+.mark { width: 1.125rem; height: 1.125rem; flex: none; }
+.mark rect { fill: var(--ink); }
+.mark .mark-top { fill: var(--signal); }
+
+.topbar-actions { order: 2; display: flex; align-items: center; }
 
 .top-nav {
   order: 3;
@@ -279,16 +320,8 @@ guides { display: none; }
 
 .top-nav ul {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: .35rem clamp(.85rem, 2.5vw, 1.75rem);
-}
-
-.top-nav .nav-sep {
-  width: 1px;
-  height: .85rem;
-  background: var(--rule);
-  flex: none;
+  gap: clamp(1rem, 3vw, 2rem);
 }
 
 .top-nav a {
@@ -307,12 +340,10 @@ guides { display: none; }
   transition: color .2s;
 }
 .top-nav a:hover,
-.top-nav a[aria-current="true"],
-.top-nav a[aria-current="page"] {
+.top-nav a[aria-current="true"] {
   color: var(--ink);
 }
-.top-nav a[aria-current="true"]::after,
-.top-nav a[aria-current="page"]::after {
+.top-nav a[aria-current="true"]::after {
   content: "";
   position: absolute;
   left: 0;
@@ -322,11 +353,88 @@ guides { display: none; }
   background: var(--signal);
 }
 
-@media (max-width: 479px) {
-  .top-nav a {
-    font-size: var(--fs-micro);
-    letter-spacing: .06em;
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  letter-spacing: .05em;
+  color: var(--ink-2);
+  line-height: 1.45;
+  min-width: 0;
+}
+
+.beacon {
+  position: relative;
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--signal);
+}
+.beacon::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1px solid var(--signal);
+  animation: beacon 2.4s var(--ease) infinite;
+}
+@keyframes beacon {
+  0%        { transform: scale(.6); opacity: .9; }
+  70%, 100% { transform: scale(1.8); opacity: 0; }
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .4rem .7rem;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: border-color .2s, color .2s;
+}
+.theme-toggle:hover { border-color: var(--line); color: var(--ink); }
+.theme-toggle svg { width: 14px; height: 14px; }
+.theme-toggle .sun-core { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.theme-toggle .sun-rays path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+.theme-toggle .moon { fill: currentColor; display: none; }
+:root[data-theme="dark"] .theme-toggle .sun-core,
+:root[data-theme="dark"] .theme-toggle .sun-rays { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
+.theme-toggle-label { display: none; }
+
+@media (min-width: 720px) {
+  :root { --nav-h: 4.25rem; }
+
+  .topbar-inner {
+    flex-wrap: nowrap;
+    min-height: var(--nav-h);
+    padding-block: .65rem;
+    gap: 1.75rem;
   }
+
+  .top-nav {
+    order: 2;
+    flex: none;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .topbar-actions { order: 3; }
+}
+
+@media (min-width: 860px) {
+  /* Pin width so "Dark" and "Light" occupy the same space on rewrite. */
+  .theme-toggle-label { display: inline-block; min-width: 3.25em; }
 }
 
 /* --- 6. Sections --------------------------------------------------------- */
