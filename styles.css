@@ -1115,8 +1115,10 @@ guides { display: none; }
 
 /* --- 13. Case studies page ----------------------------------------------- */
 
-/* Exempt top hero from JS fade-up so first paint has 0 CLS */
-.has-js .section-case-hero > * {
+/* Exempt case-study sections from JS opacity-0 fade so tall pages never stall
+   on short mobile viewports and first paint stays at 0 CLS. */
+.has-js .section-case-hero > *,
+.has-js .section-case > * {
   opacity: 1 !important;
   transform: none !important;
   transition: none !important;
@@ -1147,7 +1149,7 @@ guides { display: none; }
 }
 
 .case-header {
-  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
 }
 
 .case-title {
@@ -1210,10 +1212,107 @@ guides { display: none; }
   font-weight: 600;
 }
 
+/* UX Anatomy & Edge-Case Flow blocks */
+.ux-block {
+  margin-bottom: clamp(2.25rem, 4.5vw, 3.25rem);
+}
+
+.ux-block-label {
+  font-family: var(--mono);
+  font-size: var(--fs-micro);
+  font-weight: 500;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: .85rem;
+}
+
+/* 2x2 schematic UX grid with 1px inner hairlines */
+.ux-anatomy {
+  display: grid;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+@media (min-width: 760px) {
+  .ux-anatomy { grid-template-columns: 1fr 1fr; }
+}
+
+.ux-cell {
+  background: var(--paper);
+  padding: 1.25rem 1.35rem;
+}
+.ux-cell h3 {
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: .55rem;
+}
+.ux-cell p {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.ux-cell code {
+  font-family: var(--mono);
+  font-size: .88em;
+  color: var(--ink);
+}
+
+/* 4-step horizontal edge-case state strip */
+.flow-strip {
+  display: grid;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+@media (min-width: 860px) {
+  .flow-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.flow-step {
+  position: relative;
+  background: var(--surface);
+  padding: 1.1rem 1.2rem;
+}
+.flow-step.is-edge {
+  background: color-mix(in srgb, var(--signal) 7%, var(--surface));
+}
+.flow-num {
+  display: block;
+  font-family: var(--mono);
+  font-size: var(--fs-micro);
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: .45rem;
+}
+.flow-step.is-edge .flow-num {
+  color: var(--signal);
+}
+.flow-title {
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: .45rem;
+}
+.flow-desc {
+  font-size: .975rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
 /* Visual frames */
 .case-frames {
   display: grid;
   gap: clamp(3.5rem, 7vw, 6rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
 }
 
 .case-frame {
@@ -1257,6 +1356,9 @@ guides { display: none; }
   background-size: 24px 24px;
   color: var(--ink-3);
 }
+.case-placeholder.is-flow {
+  aspect-ratio: 21 / 9;
+}
 .case-placeholder.is-dark {
   background-color: #161614;
   color: #a8a298;
@@ -1271,7 +1373,7 @@ guides { display: none; }
 .case-placeholder p {
   font-family: var(--mono);
   font-size: var(--fs-small);
-  max-width: 34ch;
+  max-width: 40ch;
 }
 
 /* Frame narrative + structural callouts */
