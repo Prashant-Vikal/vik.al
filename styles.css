@@ -325,7 +325,7 @@ guides { display: none; }
   gap: .35rem clamp(.85rem, 2.5vw, 1.75rem);
 }
 
-.top-nav .nav-sep {
+.top-nav ul .nav-sep {
   width: 1px;
   height: .85rem;
   background: var(--rule);
