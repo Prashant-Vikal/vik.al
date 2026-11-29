@@ -1112,3 +1112,218 @@ guides { display: none; }
   letter-spacing: .06em;
   color: var(--ink-3);
 }
+
+/* --- 13. Case studies page ----------------------------------------------- */
+
+/* Exempt top hero from JS fade-up so first paint has 0 CLS */
+.has-js .section-case-hero > * {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+.section-case-hero {
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.case-page-title {
+  font-size: clamp(2.25rem, 5.4vw, 4rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  max-width: 16em;
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.case-register {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0;
+}
+
+.section-case {
+  border-top: 1px solid var(--rule);
+}
+
+.case-header {
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.case-title {
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  max-width: 24em;
+  margin-bottom: 1.25rem;
+}
+
+.case-intro {
+  color: var(--ink-2);
+  max-width: 40em;
+}
+
+/* Metric strip */
+.case-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+  margin: 2rem 0 0;
+  padding: 1.25rem 0;
+  border-block: 1px solid var(--rule);
+}
+@media (min-width: 760px) {
+  .case-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.case-metrics dt {
+  font-family: var(--mono);
+  font-size: var(--fs-micro);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: .3rem;
+}
+.case-metrics dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+/* Stealth confidentiality banner */
+.case-notice {
+  margin-top: 1.75rem;
+  padding: .9rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--signal);
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: 52em;
+}
+.case-notice strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Visual frames */
+.case-frames {
+  display: grid;
+  gap: clamp(3.5rem, 7vw, 6rem);
+}
+
+.case-frame {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.case-frame-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 760px) {
+  .case-frame-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.case-frame-media {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+.case-frame-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Temporary schematic placeholder until screenshots are dropped in */
+.case-placeholder {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: 2rem;
+  text-align: center;
+  background-image:
+    linear-gradient(to right, var(--rule-faint) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--rule-faint) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink-3);
+}
+.case-placeholder.is-dark {
+  background-color: #161614;
+  color: #a8a298;
+}
+.case-placeholder-tag {
+  font-family: var(--mono);
+  font-size: var(--fs-micro);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.case-placeholder p {
+  font-family: var(--mono);
+  font-size: var(--fs-small);
+  max-width: 34ch;
+}
+
+/* Frame narrative + structural callouts */
+.case-frame-body {
+  display: grid;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.case-frame-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem .85rem;
+}
+
+.case-frame-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.625rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.case-frame-desc {
+  color: var(--ink-2);
+  max-width: 44em;
+}
+
+.case-annotations {
+  display: grid;
+  gap: .75rem 2rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--rule-faint);
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  line-height: 1.55;
+  color: var(--ink-3);
+}
+@media (min-width: 760px) {
+  .case-annotations { grid-template-columns: 1fr 1fr; }
+}
+.case-annotations strong {
+  color: var(--ink-2);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.case-links {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
