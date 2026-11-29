@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Case Studies — Vik Al</title>
-<meta name="description" content="Selected product design case studies by Vik Al: Cypherock hardware & software ecosystem ($0 to $1.16M ARR) and OrbitWatch geospatial AI tactical UI.">
+<meta name="description" content="Hands-on UX architecture and shipped product craft by Vik Al: Cypherock hardware & software ecosystem ($0 to $1.16M ARR) and OrbitWatch geospatial AI tactical UI.">
 <link rel="canonical" href="https://vik.al/case-studies.html">
 <meta name="author" content="Vik Al">
 
@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://vik.al/case-studies.html">
 <meta property="og:site_name" content="Vik Al">
 <meta property="og:title" content="Case Studies — Vik Al">
-<meta property="og:description" content="Shipped product craft and systems architecture across hardware security (Cypherock) and geospatial defense AI (OrbitWatch).">
+<meta property="og:description" content="UX architecture, edge-case flows, and shipped interfaces across hardware security (Cypherock) and geospatial defense AI (OrbitWatch).">
 <meta property="og:image" content="https://vik.al/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -94,10 +94,10 @@
       <span class="label label-count">Two dossiers</span>
     </div>
 
-    <h1 class="case-page-title" id="case-index-h">Shipped craft, backed by systems.</h1>
+    <h1 class="case-page-title" id="case-index-h">Shipped UX craft, backed by systems.</h1>
 
     <p class="lede">
-      Two trust-critical product ecosystems, showing how architecture, component logic, and hands-on interface execution translate into commercial outcomes and zero-error workflows.
+      Two trust-critical product ecosystems—breaking down where user mental models failed, which shortcuts I rejected, how edge cases were structured, and what shipped.
     </p>
 
     <ol class="register case-register">
@@ -138,7 +138,7 @@
       <p class="role-meta"><span class="role-title">Head of Design</span> · <span class="role-years">Crypto Hardware Security</span></p>
       <h2 class="case-title" id="cypherock-h">Taking a hardware security ecosystem from pre-launch beta to <em>$1.16M ARR</em>.</h2>
       <p class="case-intro">
-        I joined Cypherock pre-launch with zero orders, a placeholder site, an early hardware prototype, and a basic companion app. Partnering directly with the CEO and CTO, I ran design as a company-level function, taking end-to-end accountability across physical hardware, desktop software, mobile parity, web conversion, and B2B white-labeling.
+        I joined Cypherock pre-launch with zero orders, a placeholder site, an early hardware prototype, and a proof-of-concept companion app. Partnering directly with the CEO and CTO, I owned the complete user experience—spanning X1 hardware touchpoints, the launch storefront, CySync desktop from scratch, CySync Mobile v2 parity, and our v2 design system (VikSchema).
       </p>
 
       <dl class="case-metrics">
@@ -161,52 +161,102 @@
       </dl>
     </header>
 
+    <!-- UX Anatomy -->
+    <div class="ux-block">
+      <p class="ux-block-label">UX Anatomy · How the interaction problem was solved</p>
+      <div class="ux-anatomy">
+        <div class="ux-cell">
+          <h3>Broken mental model</h3>
+          <p>Consumer software trains people to expect a "Reset Password" button and single-screen confirmation. Self-custodial hardware splits authority across a physical vault, four NFC cards, and companion software—with zero undo.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Where users broke</h3>
+          <p>First-time buyers froze during hardware-software pairing, key-splitting, and inheritance setup—terrified a wrong tap or mid-flow timeout would permanently lock their savings. Meanwhile, experienced users abandoned Mobile v1 because stripped-down screens forced them back to desktop.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Shortcut I rejected</h3>
+          <p>Hiding cryptographic mechanics behind a slick "one-click magic" wizard, or pruning advanced controls from mobile to keep screens looking minimal. Both feel clean in a demo and collapse the moment a real failure occurs.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Interaction mechanics</h3>
+          <p>Separated <em>guidance</em> from <em>control</em>. Mapped every failure and recovery branch before drawing happy paths, kept physical-vs-app authority explicit at each step, and rebuilt Mobile v2 around progressive disclosure to hit 1:1 desktop parity.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edge-Case State Strip -->
+    <div class="ux-block">
+      <p class="ux-block-label">Edge-Case Flow · Hardware handshake timeout during irreversible action</p>
+      <ol class="flow-strip">
+        <li class="flow-step">
+          <span class="flow-num">01 / App intent</span>
+          <p class="flow-title">Prepare &amp; explain stakes</p>
+          <p class="flow-desc">CySync states plainly what will change and why physical device verification is required before initiating.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">02 / Device prompt</span>
+          <p class="flow-title">Dual-surface state sync</p>
+          <p class="flow-desc">App mirrors the exact prompt shown on the X1 screen so the user always knows which surface holds control.</p>
+        </li>
+        <li class="flow-step is-edge">
+          <span class="flow-num">03 / Timeout edge case</span>
+          <p class="flow-title">Preserve state, zero panic</p>
+          <p class="flow-desc">If a card tap fails or USB drops, the UI confirms funds remain untouched and resumes cleanly from the last verified checkpoint.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">04 / Final gate</span>
+          <p class="flow-title">Explicit human sign-off</p>
+          <p class="flow-desc">Irreversible confirmation stays on the physical device—eliminating accidental clicks while removing anxiety.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Visual Frames -->
     <div class="case-frames">
 
-      <!-- Frame 1.1: Hardware + Storefront -->
+      <!-- Frame 1.1: System Flow / Wireframe Architecture -->
       <figure class="case-frame">
         <div class="case-frame-media">
           <!--
-            DROP-IN IMAGE:
-            Replace the placeholder div below with:
-            <img src="/assets/cypherock-ecosystem.webp" alt="Cypherock X1 hardware vault, NFC cards, and cypherock.com launch storefront" loading="lazy">
+            DROP-IN FLOW MAP / WIREFRAME:
+            <img src="/assets/cypherock-flow-architecture.webp" alt="End-to-end CySync hardware-software pairing, inheritance, and error recovery flow diagram" loading="lazy">
           -->
-          <div class="case-placeholder">
-            <span class="case-placeholder-tag">Frame 01.1 · 16:9</span>
-            <p>Cypherock X1 Hardware + Launch Storefront (cypherock.com)</p>
+          <div class="case-placeholder is-flow">
+            <span class="case-placeholder-tag">Frame 01.1 · End-to-End UX Flow &amp; Edge-Case Map</span>
+            <p>Hardware-Software Handshake, Inheritance Setup &amp; Failure Branches</p>
           </div>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">01.1</span>
-            <h3 class="case-frame-title">Physical-to-digital trust: X1 hardware &amp; launch storefront</h3>
+            <h3 class="case-frame-title">Mapping worst-case scenarios before drawing screens</h3>
           </div>
           <p class="case-frame-desc">
-            Self-custody buyers will not trust unfamiliar hardware with their savings if the buying flow feels fragmented. Working directly with the CEO on copy and conversion flow, I shipped the launch website alongside hardware and packaging refinements, making a complex multi-card security model legible on first visit. The storefront has converted unchanged for over three years.
+            On our flagship crypto inheritance workflow, I deliberately paused the standard UI pipeline with the CEO. Because users were configuring worst-case scenarios for their life savings, we mapped every recovery failure, timeout, and beneficiary edge case into a complete interaction tree before touching visual polish.
           </p>
           <ul class="case-annotations">
-            <li><strong>Constraint:</strong> Zero brand history in a high-anxiety financial category.</li>
-            <li><strong>Decision:</strong> Unified physical unboxing language and web narrative into one trust progression.</li>
+            <li><strong>User friction:</strong> Anxiety spikes whenever a recovery step fails to explain whether existing funds are still safe.</li>
+            <li><strong>Interaction fix:</strong> Every error branch states current asset safety first, then gives a single concrete recovery step.</li>
           </ul>
         </figcaption>
       </figure>
 
-      <!-- Frame 1.2: Desktop + Mobile Parity (2-up) -->
+      <!-- Frame 1.2: Shipped Desktop + Mobile Parity (2-up) -->
       <figure class="case-frame">
         <div class="case-frame-grid">
           <div class="case-frame-media">
             <!-- <img src="/assets/cysync-desktop.webp" alt="CySync desktop app hardware verification and inheritance workflow" loading="lazy"> -->
             <div class="case-placeholder">
-              <span class="case-placeholder-tag">Frame 01.2A · Desktop</span>
-              <p>CySync Desktop · Verification &amp; Inheritance Flow</p>
+              <span class="case-placeholder-tag">Frame 01.2A · Shipped Desktop UI</span>
+              <p>CySync Desktop · Verification &amp; Inheritance Workflow</p>
             </div>
           </div>
 
           <div class="case-frame-media">
             <!-- <img src="/assets/cysync-mobile-v2.webp" alt="CySync Mobile v2 portfolio and transaction views with desktop parity" loading="lazy"> -->
             <div class="case-placeholder">
-              <span class="case-placeholder-tag">Frame 01.2B · Mobile</span>
+              <span class="case-placeholder-tag">Frame 01.2B · Shipped Mobile UI</span>
               <p>CySync Mobile v2 · 1:1 Desktop Parity</p>
             </div>
           </div>
@@ -215,39 +265,64 @@
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">01.2</span>
-            <h3 class="case-frame-title">Holding the gate on trust-critical flows: CySync Desktop &amp; Mobile v2</h3>
+            <h3 class="case-frame-title">CySync Desktop &amp; Mobile v2: dense capability without cognitive overload</h3>
           </div>
           <p class="case-frame-desc">
-            Designed CySync desktop from scratch and independently took CySync Mobile v2 to full functional parity with the data-heavy desktop interface. On irreversible workflows like crypto inheritance and hardware handshakes, I slowed the standard pipeline with leadership to make every physical confirmation and failure recovery state explicit.
+            Designed CySync desktop from the ground up and independently took CySync Mobile v2 from a stripped-down companion to full 1:1 functional parity with desktop—restructuring dense multi-wallet data around contextual drawers and progressive disclosure so power users never lost capability on small screens.
           </p>
           <ul class="case-annotations">
-            <li><strong>Desktop:</strong> Separated guidance from control so users never rush worst-case recovery steps.</li>
-            <li><strong>Mobile v2:</strong> Progressive disclosure preserved power-user controls without hiding security checkpoints.</li>
+            <li><strong>User friction:</strong> Early mobile stripped out key flows, forcing users to switch devices mid-task.</li>
+            <li><strong>Interaction fix:</strong> Layered secondary telemetry behind focused triggers while keeping security checkpoints uncollapsed.</li>
           </ul>
         </figcaption>
       </figure>
 
-      <!-- Frame 1.3: VikSchema + Odix Pay -->
+      <!-- Frame 1.3: Hardware + Storefront -->
       <figure class="case-frame">
         <div class="case-frame-media">
-          <!-- <img src="/assets/cypherock-vikschema-odix.webp" alt="VikSchema design system architecture and Odix Pay white-label customization" loading="lazy"> -->
+          <!-- <img src="/assets/cypherock-ecosystem.webp" alt="Cypherock X1 hardware vault, NFC cards, and cypherock.com launch storefront" loading="lazy"> -->
           <div class="case-placeholder">
-            <span class="case-placeholder-tag">Frame 01.3 · System</span>
-            <p>VikSchema v2 Architecture + Odix Pay White-Label</p>
+            <span class="case-placeholder-tag">Frame 01.3 · Physical-to-Digital Ecosystem</span>
+            <p>Cypherock X1 Hardware, Packaging &amp; Launch Storefront (cypherock.com)</p>
           </div>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">01.3</span>
-            <h3 class="case-frame-title">Scaling without UX debt: VikSchema &amp; B2B white-labeling</h3>
+            <h3 class="case-frame-title">Making a complex security model legible before the first click</h3>
           </div>
           <p class="case-frame-desc">
-            To ship across hardware, desktop, mobile, and marketing without growing a bloated team, I architected VikSchema, separating structure, styling, layout, and context with 1:1 engineering parity. That foundation let us customize X1 hardware and CySync for Odix Pay as a B2B white-label program without breaking core workflows.
+            Buyers will not wire money into an unknown hardware wallet that feels vague or fragile. Collaborating on X1 form and packaging alongside the hardware team—and partnering with the CEO on storefront copy and conversion flow—created a transparent buying narrative that ran unchanged for over three years and anchored multiple six-figure chain collaboration funds.
           </p>
           <ul class="case-annotations">
-            <li><strong>Architecture:</strong> Responsibility-driven component layers mapped directly to engineering tokens.</li>
-            <li><strong>Commercial proof:</strong> Carried a second brand (Odix Pay) and supported CyChain fundraise decks ($3.5B+ AUM LOIs).</li>
+            <li><strong>User friction:</strong> Seedless multi-card custody sounded abstract and risky to first-time buyers.</li>
+            <li><strong>Interaction fix:</strong> Explained exact physical mechanics plainly from landing page through unboxing—zero black-box claims.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 1.4: VikSchema + Odix Pay -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <!-- <img src="/assets/cypherock-vikschema-odix.webp" alt="VikSchema design system architecture and Odix Pay white-label customization" loading="lazy"> -->
+          <div class="case-placeholder">
+            <span class="case-placeholder-tag">Frame 01.4 · System &amp; Multi-Brand Proof</span>
+            <p>VikSchema v2 Architecture + Odix Pay White-Label</p>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.4</span>
+            <h3 class="case-frame-title">Scaling hands-on craft: VikSchema &amp; B2B white-labeling</h3>
+          </div>
+          <p class="case-frame-desc">
+            Architected VikSchema to separate structure, styling, layout, and context into independent layers mapped 1:1 to engineering, paired with Handsoff (a Figma plugin I coded to auto-generate component docs). That foundation supported a fortnightly shipping cadence for three years and let us white-label X1 and CySync for Odix Pay without rewriting core flows.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operational friction:</strong> One lean function shipping across hardware, desktop, mobile, web, and contractors risked rapid UI drift.</li>
+            <li><strong>System fix:</strong> Responsibility-driven layers locked interaction behavior while letting brand tokens swap cleanly for B2B partners.</li>
           </ul>
         </figcaption>
       </figure>
@@ -273,48 +348,124 @@
       <p class="role-meta"><span class="role-title">Consulting VP of Design</span> · <span class="role-years">Stealth Defense AI &amp; Geospatial Intelligence</span></p>
       <h2 class="case-title" id="orbitwatch-h">Architecting <em class="em-lc">zero-error tactical UI</em> for an autonomous geospatial AI engine.</h2>
       <p class="case-intro">
-        OrbitWatch ingests Synthetic Aperture Radar (SAR) satellite feeds through a multimodal AI pipeline to establish verified Physical Truth against spoofed AIS transponders and manipulated stockpile reports. As Consulting VP of Design, I defined the foundational interface architecture for the Gap Engine (Next.js, Mapbox) and codified the Human-Autonomy Teaming (HAT) boundary rules so analysts never suffer cognitive paralysis or blindly trust uncertain AI outputs.
+        OrbitWatch ingests Synthetic Aperture Radar (SAR) satellite feeds through a multimodal AI pipeline to establish verified Physical Truth against spoofed AIS transponders and manipulated stockpile reports. As Consulting VP of Design, I defined the foundational interface architecture for the Gap Engine (Next.js, Mapbox) and codified the Human-Autonomy Teaming (HAT) rules that govern how analysts evaluate uncertain, high-latency AI outputs.
       </p>
 
       <p class="case-notice">
-        <strong>Confidentiality note:</strong> Abstracted from a stealth engagement. First-pass tactical layouts and component states below use synthetic coordinates and sanitized telemetry.
+        <strong>Confidentiality note:</strong> Abstracted from a stealth engagement. First-pass tactical layouts, flows, and component states below use synthetic coordinates and sanitized telemetry.
       </p>
     </header>
 
+    <!-- UX Anatomy -->
+    <div class="ux-block">
+      <p class="ux-block-label">UX Anatomy · Designing for AI uncertainty &amp; high latency</p>
+      <div class="ux-anatomy">
+        <div class="ux-cell">
+          <h3>Broken mental model</h3>
+          <p>Analysts instinctively read a map as live real-time truth and treat a clean AI label as settled fact. Neither holds when satellite passes are asynchronous and radar-vision models carry variable confidence.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Where users broke</h3>
+          <p>Cognitive paralysis under raw radar data lakes, "cry-wolf" fatigue from unfiltered anomaly alerts, and false trust (or total abandonment) whenever a model returned low-confidence outputs or stalled behind an unexplained spinner.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Shortcut I rejected</h3>
+          <p>Autonomous AI resolution, generic loading spinners that mask stale satellite data, or collapsing intelligence likelihood and model confidence into a single polished summary sentence.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Interaction mechanics</h3>
+          <p>Pinned all headlines to physical acquisition time (<code>T_acq</code>), enforced elapsed-time latency visibility (<em>silence never means safe</em>), and built tiered confidence gates so AI computes and recommends while the operator inspects raw evidence and holds the final gate.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edge-Case State Strip -->
+    <div class="ux-block">
+      <p class="ux-block-label">Edge-Case Flow · Delayed satellite pass + low-confidence Dark Anomaly</p>
+      <ol class="flow-strip">
+        <li class="flow-step">
+          <span class="flow-num">01 / Stale window</span>
+          <p class="flow-title">Expose latency (Principle P7)</p>
+          <p class="flow-desc">No spinner without an elapsed timer. Viewport displays last verified pass and live signal age—silence never implies clear waters.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">02 / Ingestion</span>
+          <p class="flow-title">Pin physical capture (T_acq)</p>
+          <p class="flow-desc">Alert headline anchors strictly to radar acquisition UTC, separate from AI processing time (T_ready), preventing stale calls.</p>
+        </li>
+        <li class="flow-step is-edge">
+          <span class="flow-num">03 / Low confidence (&lt;60%)</span>
+          <p class="flow-title">Graceful Failure degradation</p>
+          <p class="flow-desc">AI steps back instead of guessing—suppressing auto-alerts, surfacing uncertainty explicitly, and dropping cleanly to raw radar evidence.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">04 / Final gate</span>
+          <p class="flow-title">Operator inspection &amp; call</p>
+          <p class="flow-desc">Heavy sensor layers expand on demand (Double-Bounce / shadow metrics); human analyst confirms or dismisses the Dark Asset.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Visual Frames -->
     <div class="case-frames">
 
-      <!-- Frame 2.1: First-pass Gap Engine Viewport -->
+      <!-- Frame 2.1: Confidence & Decision Flow Matrix -->
       <figure class="case-frame">
         <div class="case-frame-media">
-          <!-- <img src="/assets/orbitwatch-gap-engine.webp" alt="Abstracted OrbitWatch dark-mode Gap Engine geospatial dashboard mockup" loading="lazy"> -->
-          <div class="case-placeholder is-dark">
-            <span class="case-placeholder-tag">Frame 02.1 · 16:9 Dark Mode</span>
-            <p>First-Pass Gap Engine Viewport (SAR Footprint vs. AIS Broadcast)</p>
+          <!-- <img src="/assets/orbitwatch-hat-flow.webp" alt="OrbitWatch Gap Engine decision tree and HAT confidence calibration matrix" loading="lazy"> -->
+          <div class="case-placeholder is-dark is-flow">
+            <span class="case-placeholder-tag">Frame 02.1 · Interaction Logic &amp; Confidence Gate Flow</span>
+            <p>SAR vs. AIS Gap Engine &amp; 3-Tier Confidence Routing (&gt;90% · 60–89% · &lt;60%)</p>
           </div>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">02.1</span>
-            <h3 class="case-frame-title">The Gap Engine viewport: Physical Truth vs. Reported Reality</h3>
+            <h3 class="case-frame-title">Calibrating autonomy before designing a single alert card</h3>
           </div>
           <p class="case-frame-desc">
-            A high-contrast dark-mode spatial interface built for Next.js and Mapbox. When a radar-verified vessel or physical operation shows no matching transponder broadcast, the Gap Engine surfaces a Dark Anomaly alert with strict timestamp discipline and controlled alert budgets to prevent the cry-wolf effect.
+            Instead of treating every AI output as a uniform notification, I defined a strict three-tier interaction boundary: high-confidence matches (&gt;90%) log passively to protect attention; mid-confidence anomalies (60–89%) pause for a fast binary operator review; low-confidence outputs (&lt;60%) trigger Graceful Failure and hand raw evidence straight to the analyst.
           </p>
           <ul class="case-annotations">
-            <li><strong>Time discipline:</strong> Headlines anchor strictly to satellite acquisition time (T_acq), never AI completion time (T_ready).</li>
-            <li><strong>Cognitive load:</strong> Side-by-side asset verification keeps dense sensor layers progressively disclosed on demand.</li>
+            <li><strong>User friction:</strong> Uniform alerts force analysts to audit routine matches and ignore real threats under fatigue.</li>
+            <li><strong>Interaction fix:</strong> Confidence tiers control UI interruption directly—enforcing alert budgets against the cry-wolf effect.</li>
           </ul>
         </figcaption>
       </figure>
 
-      <!-- Frame 2.2: Multimodal AI + HAT Boundary Components (2-up) -->
+      <!-- Frame 2.2: First-pass Gap Engine Viewport -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <!-- <img src="/assets/orbitwatch-gap-engine.webp" alt="Abstracted OrbitWatch dark-mode Gap Engine geospatial dashboard mockup" loading="lazy"> -->
+          <div class="case-placeholder is-dark">
+            <span class="case-placeholder-tag">Frame 02.2 · First-Pass Spatial Viewport</span>
+            <p>Dark-Mode Gap Engine UI (SAR Footprint vs. AIS Broadcast)</p>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.2</span>
+            <h3 class="case-frame-title">The Gap Engine viewport: Physical Truth vs. Reported Reality</h3>
+          </div>
+          <p class="case-frame-desc">
+            A high-contrast dark-mode spatial layout built for Next.js and Mapbox. Side-by-side verification lets operators compare physical radar returns against public AIS broadcasts on one plane while tucking dense telemetry behind progressive disclosure drawers.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Overlaying raw SAR parameters onto live maritime maps creates visual fatigue within minutes.</li>
+            <li><strong>Interaction fix:</strong> Default viewport carries only spatial footprint, anomaly status, and T_acq—deep telemetry opens contextually.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 2.3: Multimodal AI + HAT Boundary Components (2-up) -->
       <figure class="case-frame">
         <div class="case-frame-grid">
           <div class="case-frame-media">
             <!-- <img src="/assets/orbitwatch-multimodal-cards.webp" alt="Double-Bounce Reflection and Shadow Volumetric telemetry verification cards" loading="lazy"> -->
             <div class="case-placeholder is-dark">
-              <span class="case-placeholder-tag">Frame 02.2A · Telemetry</span>
+              <span class="case-placeholder-tag">Frame 02.3A · Multimodal Telemetry</span>
               <p>Double-Bounce &amp; Shadow Volumetric Cards (Rule COPY-2)</p>
             </div>
           </div>
@@ -322,23 +473,23 @@
           <div class="case-frame-media">
             <!-- <img src="/assets/orbitwatch-hat-states.webp" alt="HAT Boundary components: Graceful Failure state and Asynchronous Latency loader" loading="lazy"> -->
             <div class="case-placeholder is-dark">
-              <span class="case-placeholder-tag">Frame 02.2B · HAT States</span>
-              <p>Graceful Failure State &amp; Asynchronous Latency Loader</p>
+              <span class="case-placeholder-tag">Frame 02.3B · HAT Component States</span>
+              <p>Graceful Failure State &amp; Elapsed-Time Latency Loader</p>
             </div>
           </div>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
-            <span class="ex-num">02.2</span>
-            <h3 class="case-frame-title">Visualizing AI uncertainty &amp; holding the HAT boundary</h3>
+            <span class="ex-num">02.3</span>
+            <h3 class="case-frame-title">Visualizing algorithmic reasoning &amp; holding the HAT boundary</h3>
           </div>
           <p class="case-frame-desc">
-            Abstracted the edge-case logic for Double-Bounce Reflection Analysis and Shadow Volumetric Modeling into strict component rules. Low-confidence model outputs degrade visibly into Graceful Failure states rather than auto-deciding, and high-latency satellite passes surface explicit elapsed timers, never ambiguous spinners.
+            Translated Double-Bounce Reflection Analysis and Shadow Volumetric Modeling into scannable evidence cards governed by strict copy and state rules—ensuring operators see <em>why</em> the model flagged a vessel or tank fill shift without blending certainty levels.
           </p>
           <ul class="case-annotations">
-            <li><strong>Rule COPY-2:</strong> ICD 203 likelihood and model confidence are never combined into a single sentence.</li>
-            <li><strong>Principle P7:</strong> Silence never means safe—every latency window displays elapsed time and last-known state.</li>
+            <li><strong>Rule COPY-2:</strong> ICD 203 likelihood and model confidence are displayed in separate fields—never merged into one sentence.</li>
+            <li><strong>Principle P7:</strong> Asynchronous latency loaders always display elapsed time and last-known state instead of a blind spinner.</li>
           </ul>
         </figcaption>
       </figure>
@@ -346,7 +497,7 @@
     </div>
 
     <nav class="link-container case-links" aria-label="OrbitWatch artifacts">
-      <a class="link-secondary" href="/OrbitWatch.html" target="_blank" rel="noopener noreferrer">View HAT Boundary Specification (PDF) ↗</a>
+      <a class="link-secondary" href="/OrbitWatch.html" target="_blank" rel="noopener noreferrer">View Full HAT Boundary Specification (PDF) ↗</a>
     </nav>
   </section>
 
