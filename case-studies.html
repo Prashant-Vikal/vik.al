@@ -474,12 +474,132 @@
 
       <!-- Frame 2.1: Confidence & Decision Flow Matrix -->
       <figure class="case-frame">
-        <div class="case-frame-media">
-          <!-- <img src="/assets/orbitwatch-hat-flow.webp" alt="OrbitWatch Gap Engine decision tree and HAT confidence calibration matrix" loading="lazy"> -->
+        <!-- <div class="case-frame-media">
+          <img src="/assets/orbitwatch-hat-flow.webp" alt="OrbitWatch Gap Engine decision tree and HAT confidence calibration matrix" loading="lazy">
           <div class="case-placeholder is-dark is-flow">
             <span class="case-placeholder-tag">Frame 02.1 · Interaction Logic &amp; Confidence Gate Flow</span>
             <p>SAR vs. AIS Gap Engine &amp; 3-Tier Confidence Routing (&gt;90% · 60–89% · &lt;60%)</p>
           </div>
+        </div> -->
+
+        <div class="case-frame-media case-diagram-wrap">
+          <svg class="case-diagram" viewBox="0 0 960 400" role="img" aria-label="OrbitWatch Gap Engine flow: SAR satellite radar feeds and public AIS broadcasts converge into the Gap Engine comparison layer, routing outputs across three confidence tiers—greater than 90 percent logged passively, 60 to 89 percent routed to a human operator binary gate, and under 60 percent triggering Graceful Failure to suppress auto-alerts and expose raw SAR evidence.">
+            <defs>
+              <pattern id="grid-ow-flow" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path class="dg-grid-line" d="M24 0H0V24"/>
+              </pattern>
+            </defs>
+
+            <!-- Background grid & corner registration marks -->
+            <rect class="dg-bg" width="960" height="400"/>
+            <rect width="960" height="400" fill="url(#grid-ow-flow)"/>
+            <g class="dg-reg" aria-hidden="true">
+              <path d="M14 20h12M20 14v12"/>
+              <path d="M934 20h12M940 14v12"/>
+              <path d="M934 380h12M940 374v12"/>
+              <path d="M14 380h12M20 374v12"/>
+            </g>
+
+            <!-- Plate header -->
+            <text class="dg-plate-meta" x="40" y="34">FIG 02.1 // GAP ENGINE CONFIDENCE ROUTING</text>
+            <text class="dg-plate-meta" x="920" y="34" text-anchor="end">T_ACQ PINNED · RULE COPY-2</text>
+
+            <!-- Connectors: Ingestion -> Gap Engine -->
+            <g class="dg-wires" aria-hidden="true">
+              <path d="M228 134H260V200H294"/>
+              <path d="M228 266H260V200"/>
+              <circle class="dg-joint" cx="260" cy="200" r="3"/>
+              <path d="M289 195.5L295 200L289 204.5"/>
+
+              <!-- Gap Engine -> Tier 1 & Tier 2 -->
+              <path d="M500 200H536V98H552"/>
+              <path d="M620 98H642"/>
+              <path d="M637 93.5L643 98L637 102.5"/>
+
+              <path d="M536 200H552"/>
+              <path d="M620 200H642"/>
+              <path d="M637 195.5L643 200L637 204.5"/>
+
+              <circle class="dg-joint" cx="536" cy="200" r="3"/>
+            </g>
+
+            <!-- Connector: Gap Engine -> Tier 3 (Signal branch) -->
+            <g class="dg-wires-signal" aria-hidden="true">
+              <path d="M536 200V302H552"/>
+              <path d="M620 302H642"/>
+              <path d="M637 297.5L643 302L637 306.5"/>
+            </g>
+
+            <!-- Column 1: Dual Ingestion -->
+            <g class="dg-node">
+              <rect class="dg-box" x="40" y="92" width="188" height="84" rx="4"/>
+              <text class="dg-kicker" x="54" y="114">01A · PHYSICAL TRUTH</text>
+              <text class="dg-title" x="54" y="138">SAR Satellite Feed</text>
+              <text class="dg-sub" x="54" y="158">All-weather radar</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="40" y="224" width="188" height="84" rx="4"/>
+              <text class="dg-kicker" x="54" y="246">01B · REPORTED REALITY</text>
+              <text class="dg-title" x="54" y="270">Public AIS / GPS</text>
+              <text class="dg-sub" x="54" y="290">Transponder feeds</text>
+            </g>
+
+            <!-- Column 2: Gap Engine Comparison Core -->
+            <g class="dg-node">
+              <rect class="dg-box dg-box-core" x="296" y="116" width="204" height="168" rx="4"/>
+              <text class="dg-kicker" x="312" y="140">02 · COMPARISON LAYER</text>
+              <text class="dg-title dg-title-lg" x="312" y="166">Gap Engine</text>
+              <line class="dg-divider" x1="312" y1="181" x2="484" y2="181"/>
+              <text class="dg-spec" x="312" y="203">· SAR vs. AIS diff</text>
+              <text class="dg-spec" x="312" y="225">· Confidence scoring</text>
+              <text class="dg-spec" x="312" y="247">· Pin T_acq (UTC)</text>
+              <text class="dg-spec" x="312" y="269">· Alert budget gate</text>
+            </g>
+
+            <!-- Threshold Pills -->
+            <g class="dg-pill">
+              <rect x="552" y="86" width="68" height="24" rx="3"/>
+              <text x="586" y="102" text-anchor="middle">&gt; 90%</text>
+            </g>
+            <g class="dg-pill">
+              <rect x="552" y="188" width="68" height="24" rx="3"/>
+              <text x="586" y="204" text-anchor="middle">60–89%</text>
+            </g>
+            <g class="dg-pill dg-pill-signal">
+              <rect x="552" y="290" width="68" height="24" rx="3"/>
+              <text x="586" y="306" text-anchor="middle">&lt; 60%</text>
+            </g>
+
+            <!-- Column 3: Three Confidence-Gated UI Outcomes -->
+            <g class="dg-node">
+              <rect class="dg-box" x="644" y="58" width="276" height="80" rx="4"/>
+              <text class="dg-kicker" x="660" y="80">TIER 1 · PASSIVE FEED</text>
+              <text class="dg-title" x="660" y="102">Autonomous Log</text>
+              <text class="dg-sub" x="660" y="122">Verified traffic · zero interruption</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="644" y="160" width="276" height="80" rx="4"/>
+              <text class="dg-kicker" x="660" y="182">TIER 2 · HUMAN GATE</text>
+              <text class="dg-title" x="660" y="204">Operator Binary Review</text>
+              <text class="dg-sub" x="660" y="224">Pauses for verify / dismiss call</text>
+              <!-- Gate mark echoing homepage HAT Boundary exhibit -->
+              <circle class="dg-gate-ring" cx="894" cy="200" r="9"/>
+              <circle class="dg-gate-core" cx="894" cy="200" r="3"/>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box dg-box-signal" x="644" y="262" width="276" height="80" rx="4"/>
+              <text class="dg-kicker dg-kicker-signal" x="660" y="284">TIER 3 · GRACEFUL FAILURE</text>
+              <text class="dg-title" x="660" y="306">Suppress Alert → Raw SAR</text>
+              <text class="dg-sub" x="660" y="326">AI steps back · raw evidence exposed</text>
+            </g>
+
+            <!-- Plate footer legend -->
+            <text class="dg-plate-meta" x="40" y="376">BOUNDARY: HUMAN PERMANENTLY HOLDS THE FINAL GATE</text>
+            <text class="dg-plate-meta" x="920" y="376" text-anchor="end">NO AUTO-DECIDE · PRINCIPLE P7</text>
+          </svg>
         </div>
 
         <figcaption class="case-frame-body">
