@@ -1588,3 +1588,32 @@ guides { display: none; }
 .case-diagram .dg-gate-core {
   fill: var(--ink);
 }
+
+/* Compact 1-line plate label pinned beneath individual frame images */
+.case-frame-media {
+  display: flex;
+  flex-direction: column;
+}
+
+.case-subcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem .75rem;
+  margin-top: auto;
+  padding: .55rem .85rem;
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: var(--fs-micro);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  color: var(--ink-3);
+}
+
+.case-subcaption-id {
+  color: var(--signal);
+  font-weight: 500;
+}
