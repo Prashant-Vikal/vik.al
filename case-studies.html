@@ -531,9 +531,9 @@
       </figure>
 
       <!-- Frame 1.4: VikSchema + Odix Pay -->
-      <figure class="case-frame">
+      <!-- <figure class="case-frame">
         <div class="case-frame-media">
-          <!-- <img src="/assets/cypherock-vikschema-odix.webp" alt="VikSchema design system architecture and Odix Pay white-label customization" loading="lazy"> -->
+          <img src="/assets/cypherock-vikschema-odix.webp" alt="VikSchema design system architecture and Odix Pay white-label customization" loading="lazy">
           <div class="case-placeholder">
             <span class="case-placeholder-tag">Frame 01.4 · System &amp; Multi-Brand Proof</span>
             <p>VikSchema v2 Architecture + Odix Pay White-Label</p>
@@ -551,6 +551,59 @@
           <ul class="case-annotations">
             <li><strong>Operational friction:</strong> One lean function shipping across hardware, desktop, mobile, web, and contractors risked rapid UI drift.</li>
             <li><strong>System fix:</strong> Responsibility-driven layers locked interaction behavior while letting brand tokens swap cleanly for B2B partners.</li>
+          </ul>
+        </figcaption>
+      </figure> -->
+      
+      <!-- Frame 1.4: Onboarding Card Verification & Error Recovery Taxonomy -->
+      <figure class="case-frame">
+        <div class="case-frame-stack">
+          <div class="case-frame-media">
+            <img src="/assets/cysync-error-context.webp" width="1600" height="900" alt="CySync Desktop onboarding screen showing an in-context NFC card verification error and recovery instructions" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">01.4A</span>
+              <span>Onboarding · Card Verification Fault in Context</span>
+            </p>
+          </div>
+
+          <div class="case-frame-grid-3">
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-1.webp" width="800" height="600" alt="Zoomed-in CySync error dialog for interrupted NFC card tap with retry guidance" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4B</span>
+                <span>Tap Interrupted</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-2.webp" width="800" height="600" alt="Zoomed-in CySync error dialog for wrong or duplicate NFC card detection" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4C</span>
+                <span>Wrong Card</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-3.webp" width="800" height="600" alt="Zoomed-in CySync error dialog for hardware connection or authenticity failure" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4D</span>
+                <span>Auth / USB Fault</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.4</span>
+            <h3 class="case-frame-title">Designing calm, plain-English recovery when hardware onboarding fails</h3>
+          </div>
+          <p class="case-frame-desc">
+            First-time self-custody buyers panic the moment a physical tap fails—assuming their hardware is defective or their funds are at risk. Rather than surfacing generic error codes, CySync diagnoses the exact physical fault in context, reassures the user on asset safety, and offers a single non-destructive recovery path back into the flow.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Ambiguous hardware errors during initial setup cause immediate support tickets and abandonment.</li>
+            <li><strong>Interaction fix:</strong> Separated fault diagnosis from retry mechanics across every NFC and USB edge case so users never lose progress or wonder whether to start over.</li>
           </ul>
         </figcaption>
       </figure>
