@@ -556,7 +556,7 @@
       </figure> -->
       
       <!-- Frame 1.4: Onboarding Card Verification & Error Recovery Taxonomy -->
-      <figure class="case-frame">
+      <!-- <figure class="case-frame">
         <div class="case-frame-stack">
           <div class="case-frame-media">
             <img src="/assets/cysync-error-context.webp" width="1600" height="900" alt="CySync Desktop onboarding screen showing an in-context NFC card verification error and recovery instructions" loading="lazy">
@@ -604,6 +604,59 @@
           <ul class="case-annotations">
             <li><strong>User friction:</strong> Ambiguous hardware errors during initial setup cause immediate support tickets and abandonment.</li>
             <li><strong>Interaction fix:</strong> Separated fault diagnosis from retry mechanics across every NFC and USB edge case so users never lose progress or wonder whether to start over.</li>
+          </ul>
+        </figcaption>
+      </figure> -->
+
+      <!-- Frame 1.4: Onboarding Card Verification & Error Recovery Taxonomy -->
+      <figure class="case-frame">
+        <div class="case-frame-stack">
+          <div class="case-frame-media">
+            <img src="/assets/cysync-error-context.webp" width="1600" height="900" alt="CySync Desktop onboarding screen showing an inline X1 Card #2 mismatch error with non-destructive Retry and Report actions" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">01.4A</span>
+              <span>Onboarding · Inline Card Mismatch in Context</span>
+            </p>
+          </div>
+
+          <div class="case-frame-grid-3">
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-1.webp" width="800" height="600" alt="CySync modal flagging unauthentic X1 Vault firmware error 0x2456 with Reset and Cancel options" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4B</span>
+                <span>Firmware Integrity · Reset</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-2.webp" width="800" height="600" alt="CySync modal explaining X1 Vault server authentication failure with reconnect and Retry guidance" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4C</span>
+                <span>Server Fault · Reconnect</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-3.webp" width="800" height="600" alt="CySync hard-stop modal for ATECC secure-element firmware failure routing directly to support" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4D</span>
+                <span>ATECC Fault · Hard Stop</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.4</span>
+            <h3 class="case-frame-title">Calibrating error recovery from inline retry to hardware hard-stop</h3>
+          </div>
+          <p class="case-frame-desc">
+            During hardware onboarding, treating every failure the same either causes unnecessary panic or lets users retry past a real security fault. CySync separates recoverable physical slips from integrity failures—keeping card mismatches inline without losing progress, guiding firmware resets or USB reconnects where safe, and stripping away the retry button entirely on ATECC secure-element faults.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Generic error codes during first-time setup leave buyers unable to tell a simple NFC slip from a compromised device.</li>
+            <li><strong>Interaction fix:</strong> Mapped every hardware and server fault to a single proportional action—inline <em>Retry</em>, controlled <em>Reset</em>, guided reconnect, or an unambiguous <em>Report</em> hard-stop.</li>
           </ul>
         </figcaption>
       </figure>
