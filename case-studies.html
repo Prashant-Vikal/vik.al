@@ -38,7 +38,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&display=swap">
 <!-- <link rel="stylesheet" href="/styles.css"> -->
-<link rel="stylesheet" href="/styles.css?v=8">
+<link rel="stylesheet" href="/styles.css?v=9">
 </head>
 
 <body>
@@ -784,65 +784,90 @@
         </figcaption>
       </figure>
 
-      <!-- Frame 2.2: First-pass Gap Engine Viewport -->
+      <!-- Frame 2.2: First-Pass Spatial Viewport (Live Dashboard + SAR Drawer) -->
       <figure class="case-frame">
         <div class="case-frame-media">
-           <img src="/assets/orbitwatch-gap-engine.webp" alt="Abstracted OrbitWatch dark-mode Gap Engine geospatial dashboard mockup" loading="lazy">
-          <!-- <div class="case-placeholder is-dark">
-            <span class="case-placeholder-tag">Frame 02.2 · First-Pass Spatial Viewport</span>
-            <p>Dark-Mode Gap Engine UI (SAR Footprint vs. AIS Broadcast)</p>
-          </div> -->
+          <img src="/assets/orbitwatch-spatial-viewport.webp" width="1600" height="900" alt="OrbitWatch dark-mode SAR GEOINT terminal showing Strait of Hormuz AOI, live satellite constellation status, active Vessel Alpha dark-ship alert, and docked SAR target chip drawer" loading="lazy">
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">02.2</span>
+            <span>Gap Engine · Spatial Viewport &amp; Live Target Inspector</span>
+          </p>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">02.2</span>
-            <h3 class="case-frame-title">The Gap Engine viewport: Physical Truth vs. Reported Reality</h3>
+            <h3 class="case-frame-title">Surfacing dark anomalies against verified traffic without map saturation</h3>
           </div>
           <p class="case-frame-desc">
-            A high-contrast dark-mode spatial layout built for Next.js and Mapbox. Side-by-side verification lets operators compare physical radar returns against public AIS broadcasts on one plane while tucking dense telemetry behind progressive disclosure drawers.
+            Built directly in code to test visual hierarchy under live telemetry density, the spatial terminal pairs persistent constellation status with strict visual triage. Correlated AIS vessels recede into muted greens while non-cooperative radar returns pull immediate focus—opening a docked evidence drawer with acquisition timing, raw SAR chip diagnostics, and an explicit human escalation gate.
           </p>
           <ul class="case-annotations">
-            <li><strong>User friction:</strong> Overlaying raw SAR parameters onto live maritime maps creates visual fatigue within minutes.</li>
-            <li><strong>Interaction fix:</strong> Default viewport carries only spatial footprint, anomaly status, and T_acq—deep telemetry opens contextually.</li>
+            <li><strong>Operator friction:</strong> Dense maritime radar plots blur verified hulls with dark ships and hide whether a reading reflects current position or an older satellite pass.</li>
+            <li><strong>Interaction fix:</strong> Anchored alerts to satellite acquisition time, kept verified traffic visually recessive, and tied every anomaly directly to its underlying SAR chip before human escalation.</li>
           </ul>
         </figcaption>
       </figure>
 
-      <!-- Frame 2.3: Multimodal AI + HAT Boundary Components (2-up) -->
+      <!-- Frame 2.3: Multimodal SAR Evidence + Human-Reviewed Alert Triage -->
       <figure class="case-frame">
         <div class="case-frame-grid">
           <div class="case-frame-media">
-            <!-- <img src="/assets/orbitwatch-multimodal-cards.webp" alt="Double-Bounce Reflection and Shadow Volumetric telemetry verification cards" loading="lazy"> -->
-            <div class="case-placeholder is-dark">
-              <span class="case-placeholder-tag">Frame 02.3A · Multimodal Telemetry</span>
-              <p>Double-Bounce &amp; Shadow Volumetric Cards (Rule COPY-2)</p>
-            </div>
+            <img src="/assets/orbitwatch-sar-evidence.webp" width="1200" height="800" alt="Side-by-side OrbitWatch SAR evidence drawers comparing maritime Vessel Alpha azimuth smear against terrestrial Cezi Island Tank 14 volumetric shadow drawdown" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">02.3A</span>
+              <span>Sea &amp; Land · Multimodal SAR Evidence</span>
+            </p>
           </div>
 
           <div class="case-frame-media">
-            <!-- <img src="/assets/orbitwatch-hat-states.webp" alt="HAT Boundary components: Graceful Failure state and Asynchronous Latency loader" loading="lazy"> -->
-            <div class="case-placeholder is-dark">
-              <span class="case-placeholder-tag">Frame 02.3B · HAT Component States</span>
-              <p>Graceful Failure State &amp; Elapsed-Time Latency Loader</p>
-            </div>
+            <img src="/assets/orbitwatch-tactical-reports.webp" width="1200" height="800" alt="OrbitWatch Tactical Reports feed triaged by Critical, Elevated, and Routine severity with human watch-officer review attribution and direct plot links" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">02.3B</span>
+              <span>Tactical Reports · Human-Gated Triage</span>
+            </p>
           </div>
         </div>
 
         <figcaption class="case-frame-body">
           <div class="case-frame-head">
             <span class="ex-num">02.3</span>
-            <h3 class="case-frame-title">Visualizing algorithmic reasoning &amp; holding the HAT boundary</h3>
+            <h3 class="case-frame-title">Translating radar physics into auditable, human-reviewed intelligence</h3>
           </div>
           <p class="case-frame-desc">
-            Translated Double-Bounce Reflection Analysis and Shadow Volumetric Modeling into scannable evidence cards governed by strict copy and state rules—ensuring operators see <em>why</em> the model flagged a vessel or tank fill shift without blending certainty levels.
+            Across both maritime and terrestrial domains, OrbitWatch surfaces the physical scattering evidence behind every AI conclusion—whether azimuth Doppler smearing on a dark high-speed vessel or crescent shadow depth on a floating-roof crude tank. Machine-generated tactical assessments enter a severity-budgeted feed where every finding traces back to a pixel coordinate and requires watch-officer review before release.
           </p>
           <ul class="case-annotations">
-            <li><strong>Rule COPY-2:</strong> ICD 203 likelihood and model confidence are displayed in separate fields—never merged into one sentence.</li>
-            <li><strong>Principle P7:</strong> Asynchronous latency loaders always display elapsed time and last-known state instead of a blind spinner.</li>
+            <li><strong>Operator friction:</strong> Black-box AI alerts trigger either blind acceptance or cry-wolf fatigue when analysts cannot inspect why a model flagged an asset.</li>
+            <li><strong>Interaction fix:</strong> Paired every assessment with its physical SAR crop, explicit likelihood framing, named human review sign-off, and one-click traceability back to the spatial plot.</li>
           </ul>
         </figcaption>
       </figure>
+
+      <!-- Frame 2.4: Pipeline Observability & Model Guardrails -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <img src="/assets/orbitwatch-model-registry.webp" width="1600" height="900" alt="OrbitWatch R&D Lab showing the 8-stage SAR processing chain, 105-second latency budget, CFAR-Net v4.2, ShadowNet v2.8, and Gemini 2.5 Flash schema-locked guardrails" loading="lazy">
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">02.4</span>
+            <span>R&amp;D Lab · Latency Budget &amp; Model Registry</span>
+          </p>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.4</span>
+            <h3 class="case-frame-title">Exposing pipeline latency and model guardrails as first-class UI</h3>
+          </div>
+          <p class="case-frame-desc">
+            In high-stakes AI products, trust breaks down when inference latency and model limits live only in backend logs. The Architecture &amp; Model Registry exposes the full eight-stage downlink-to-desk chain, per-stage latency budget, and live evaluation metrics—making recall, false-alarm rejection, and schema-locked LLM hallucination controls visible directly inside the operator workspace.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operator friction:</strong> Analysts cannot calibrate trust in AI-synthesized reports when detection thresholds, inference delays, and grounding constraints are hidden.</li>
+            <li><strong>Interaction fix:</strong> Surfaced end-to-end latency budgets (105 s total) alongside versioned model cards (CFAR-Net, ShadowNet, and schema-locked report synthesis) so system limits stay legible at a glance.</li>
+          </ul>
+        </figcaption>
+      </figure>      
 
     </div>
 
