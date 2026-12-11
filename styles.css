@@ -624,10 +624,52 @@ guides { display: none; }
   }
 }
 
-.roles { display: grid; gap: 3rem; }
-@media (min-width: 820px) { .roles { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+/* ... */
+.roles {
+  display: grid;
+  gap: 2.5rem 1.75rem;
+}
+@media (min-width: 900px) {
+  .roles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 
-.role { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+.role {
+  display: flex;
+  flex-direction: column;
+}
+
+.role-media {
+  display: block;
+  margin-bottom: 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  transition: border-color .2s var(--ease);
+}
+.role-media:hover {
+  border-color: var(--signal);
+}
+.role-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  transition: transform .35s var(--ease);
+}
+.role-media:hover img {
+  transform: scale(1.015);
+}
+
+.role .link-container {
+  margin-top: auto;
+  padding-top: 1.1rem;
+}
+/* ... */
+
+/* .role { border-top: 1px solid var(--rule); padding-top: 1.5rem; } */
 
 .role-meta {
   font-family: var(--mono);
@@ -1588,6 +1630,36 @@ guides { display: none; }
 .case-diagram .dg-gate-core {
   fill: var(--ink);
 }
+.case-diagram .dg-wires-dash path {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.25;
+  stroke-dasharray: 4 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.case-diagram .dg-box-muted {
+  fill: var(--surface);
+  stroke: var(--rule);
+  stroke-width: 1.25;
+}
+.case-diagram .dg-box-slot {
+  fill: var(--paper);
+  stroke: var(--ink-2);
+  stroke-width: 1.25;
+  stroke-dasharray: 5 4;
+}
+.case-diagram .dg-badge rect {
+  fill: var(--surface);
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+.case-diagram .dg-badge text {
+  fill: var(--ink-2);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
 
 /* Compact 1-line plate label pinned beneath individual frame images */
 .case-frame-media {
@@ -1635,4 +1707,11 @@ guides { display: none; }
   .case-frame-grid-3 {
     grid-template-columns: 1fr;
   }
+}
+
+.case-links .link-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: .85rem;
+  color: var(--signal);
 }

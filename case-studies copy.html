@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Case Studies — Vik Al</title>
+<meta name="description" content="Hands-on UX architecture and shipped product craft by Vik Al: Cypherock hardware & software ecosystem ($0 to $1.16M ARR) and OrbitWatch geospatial AI tactical UI.">
+<link rel="canonical" href="https://vik.al/case-studies.html">
+<meta name="author" content="Vik Al (Prashant Vikal)">
+
+<!-- Open Graph / Slack / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vik Al">
+<meta property="og:url" content="https://vik.al/case-studies.html">
+<meta property="og:title" content="Case Studies — Cypherock &amp; OrbitWatch | Vik Al">
+<meta property="og:description" content="Shipped crypto hardware-software UX (Cypherock, 0 → $1.16M ARR) and code-built SAR geospatial AI terminal architecture (OrbitWatch).">
+<meta property="og:image" content="https://vik.al/assets/og-case-studies.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cypherock CySync hardware-mirrored signing and OrbitWatch SAR GEOINT terminal case study preview">
+
+<!-- X / Twitter Large Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Case Studies — Cypherock &amp; OrbitWatch | Vik Al">
+<meta name="twitter:description" content="Shipped crypto hardware-software UX (Cypherock, 0 → $1.16M ARR) and code-built SAR geospatial AI terminal architecture (OrbitWatch).">
+<meta name="twitter:image" content="https://vik.al/assets/og-case-studies.png">
+<meta name="twitter:image:alt" content="Cypherock CySync hardware-mirrored signing and OrbitWatch SAR GEOINT terminal case study preview">
+
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131311" media="(prefers-color-scheme: dark)">
+
+<link rel="canonical" href="https://vik.al/case-studies.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://vik.al/case-studies.html#webpage",
+  "url": "https://vik.al/case-studies.html",
+  "name": "Case Studies — Cypherock & OrbitWatch | Vik Al",
+  "description": "Hands-on product UX and systems architecture case studies for Cypherock (crypto hardware security) and OrbitWatch (AI geospatial intelligence).",
+  "author": {
+    "@type": "Person",
+    "@id": "https://vik.al/#person",
+    "name": "Vik Al",
+    "alternateName": "Prashant Vikal",
+    "url": "https://vik.al/",
+    "sameAs": [
+      "https://www.linkedin.com/in/vik-al/"
+    ]
+  }
+}
+</script>
+
+<script>
+  (function () {
+    document.documentElement.classList.add('has-js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&display=swap">
+<!-- <link rel="stylesheet" href="/styles.css"> -->
+<link rel="stylesheet" href="/styles.css?v=9">
+</head>
+
+<body>
+<a class="skip-link" href="#case-index">Skip to content</a>
+
+<div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="/">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="3" y="15.5" width="18" height="3.2" rx="1"/>
+        <rect x="3" y="10.4" width="18" height="3.2" rx="1"/>
+        <rect class="mark-top" x="3" y="5.3" width="12" height="3.2" rx="1"/>
+      </svg>
+      <span>Vik Al</span>
+    </a>
+
+    <nav class="top-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/case-studies.html" aria-current="page">Case studies</a></li>
+        <li class="nav-sep" aria-hidden="true"></li>
+        <li><a href="/#selected-work">Systems</a></li>
+        <!-- Uncomment once your GitHub repos are live:
+        <li><a href="https://github.com/YOUR-HANDLE" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        -->
+        <li><a href="/#briefing">Briefing</a></li>
+      </ul>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+        <span class="theme-toggle-icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" focusable="false">
+            <circle class="sun-core" cx="10" cy="10" r="4.2"/>
+            <g class="sun-rays">
+              <path d="M10 1.6v2.2M10 16.2v2.2M1.6 10h2.2M16.2 10h2.2M4.05 4.05l1.56 1.56M14.39 14.39l1.56 1.56M15.95 4.05l-1.56 1.56M5.61 14.39l-1.56 1.56"/>
+            </g>
+            <path class="moon" d="M13.6 12.4A5.6 5.6 0 0 1 7.6 6.4a5.6 5.6 0 1 0 6 6Z"/>
+          </svg>
+        </span>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- Index ─────────────────────────────────────────────────────── -->
+  <section class="section section-case-hero" id="case-index" aria-labelledby="case-index-h">
+    <div class="section-head">
+      <span class="label">Case studies</span>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="label label-count">Three dossiers</span>
+    </div>
+
+    <h1 class="case-page-title" id="case-index-h">Shipped UX craft, backed by systems.</h1>
+
+    <p class="lede">
+      Two trust-critical product ecosystems—breaking down where user mental models failed, which shortcuts I rejected, how edge cases were structured, and what shipped.
+    </p>
+
+    <ol class="register case-register">
+      <li>
+        <a href="#cypherock">
+          <span class="reg-num">01</span>
+          <span class="reg-name">Cypherock</span>
+          <span class="reg-meta">
+            <span class="reg-cat">Hardware · Desktop · Mobile</span>
+            <span class="reg-status">$0 → $1.16M ARR</span>
+          </span>
+          <span class="reg-go" aria-hidden="true">↓</span>
+        </a>
+      </li>
+      <li>
+        <a href="#orbitwatch">
+          <span class="reg-num">02</span>
+          <span class="reg-name">OrbitWatch</span>
+          <span class="reg-meta">
+            <span class="reg-cat">Geospatial AI · Tactical UI</span>
+            <span class="reg-status">Abstracted</span>
+          </span>
+          <span class="reg-go" aria-hidden="true">↓</span>
+        </a>
+      </li>
+      <li>
+        <a href="#vikschema">
+          <span class="reg-num">03</span>
+          <span class="reg-name">VikSchema</span>
+          <span class="reg-meta">
+            <span class="reg-cat">Design System · Multi-Brand Architecture</span>
+            <span class="reg-status">Deployed v2</span>
+          </span>
+          <span class="reg-go" aria-hidden="true">↓</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 01 Cypherock ──────────────────────────────────────────────── -->
+  <section class="section section-case" id="cypherock" aria-labelledby="cypherock-h">
+    <div class="section-head">
+      <span class="label">01 / Cypherock</span>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="label label-count">2022 – 2026</span>
+    </div>
+
+    <header class="case-header">
+      <p class="role-meta"><span class="role-title">Head of Design</span> · <span class="role-years">Crypto Hardware Security</span></p>
+      <h2 class="case-title" id="cypherock-h">Taking a hardware security ecosystem from pre-launch beta to <em>$1.16M ARR</em>.</h2>
+      <p class="case-intro">
+        I joined Cypherock pre-launch with zero orders, a placeholder site, an early hardware prototype, and a proof-of-concept companion app. Partnering directly with the CEO and CTO, I owned the complete user experience—spanning X1 hardware touchpoints, the launch storefront, CySync desktop from scratch, CySync Mobile v2 parity, and our v2 design system (VikSchema).
+      </p>
+
+      <dl class="case-metrics">
+        <div>
+          <dt>Revenue scale</dt>
+          <dd>$1.16M ARR</dd>
+        </div>
+        <div>
+          <dt>Storefront durability</dt>
+          <dd>3+ years unchanged</dd>
+        </div>
+        <div>
+          <dt>CyChain investor decks</dt>
+          <dd>$3.5B+ AUM LOIs</dd>
+        </div>
+        <div>
+          <dt>System proof</dt>
+          <dd>Odix Pay white-label</dd>
+        </div>
+      </dl>
+    </header>
+
+    <!-- UX Anatomy -->
+    <div class="ux-block">
+      <p class="ux-block-label">UX Anatomy · How the interaction problem was solved</p>
+      <div class="ux-anatomy">
+        <div class="ux-cell">
+          <!-- 1. Broken mental model -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M8.25 4H4.25a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4"/>
+              <path d="M11.75 6h4a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-4"/>
+              <path class="ux-icon-accent" d="M10 2.5v3M10 8.5v3M10 14.5v3"/>
+            </svg>
+            <span>Broken mental model</span>
+          </h3>
+          <p>Consumer software trains people to expect a "Reset Password" button and single-screen confirmation. Self-custodial hardware splits authority across a physical vault, four NFC cards, and companion software—with zero undo.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 2. Where users broke -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M10 3.25 2.75 16h14.5L10 3.25z"/>
+              <path class="ux-icon-accent" d="M10 8v3.75"/>
+              <circle class="ux-icon-dot" cx="10" cy="14" r="0.9"/>
+            </svg>
+            <span>Where users broke</span>
+          </h3>
+          <p>First-time buyers froze during hardware-software pairing, key-splitting, and inheritance setup—terrified a wrong tap or mid-flow timeout would permanently lock their savings. Meanwhile, experienced users abandoned Mobile v1 because stripped-down screens forced them back to desktop.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 3. Shortcut I rejected -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M3 10h13.5M13 6.5 16.5 10 13 13.5"/>
+              <path class="ux-icon-accent" d="M6.75 15.5 12.75 4.5"/>
+            </svg>
+            <span>Shortcut I rejected</span>
+          </h3>
+          <p>Hiding cryptographic mechanics behind a slick "one-click magic" wizard, or pruning advanced controls from mobile to keep screens looking minimal. Both feel clean in a demo and collapse the moment a real failure occurs.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 4. Interaction mechanics -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M2.5 6.5h3M9.5 6.5h8M2.5 13.5h8M14.5 13.5h3"/>
+              <circle class="ux-icon-accent" cx="7.5" cy="6.5" r="2"/>
+              <circle cx="12.5" cy="13.5" r="2"/>
+            </svg>
+            <span>Interaction mechanics</span>
+          </h3>
+          <p>Separated <em>guidance</em> from <em>control</em>. Mapped every failure and recovery branch before drawing happy paths, kept physical-vs-app authority explicit at each step, and rebuilt Mobile v2 around progressive disclosure to hit 1:1 desktop parity.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edge-Case State Strip -->
+    <div class="ux-block">
+      <p class="ux-block-label">Edge-Case Flow · Hardware handshake timeout during irreversible action</p>
+      <ol class="flow-strip">
+        <li class="flow-step">
+          <span class="flow-num">01 / App intent</span>
+          <p class="flow-title">Prepare &amp; explain stakes</p>
+          <p class="flow-desc">CySync states plainly what will change and why physical device verification is required before initiating.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">02 / Device prompt</span>
+          <p class="flow-title">Dual-surface state sync</p>
+          <p class="flow-desc">App mirrors the exact prompt shown on the X1 screen so the user always knows which surface holds control.</p>
+        </li>
+        <li class="flow-step is-edge">
+          <span class="flow-num">03 / Timeout edge case</span>
+          <p class="flow-title">Preserve state, zero panic</p>
+          <p class="flow-desc">If a card tap fails or USB drops, the UI confirms funds remain untouched and resumes cleanly from the last verified checkpoint.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">04 / Final gate</span>
+          <p class="flow-title">Explicit human sign-off</p>
+          <p class="flow-desc">Irreversible confirmation stays on the physical device—eliminating accidental clicks while removing anxiety.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Visual Frames -->
+    <div class="case-frames">
+
+      <!-- Frame 1.1: System Flow / Wireframe Architecture -->
+      <figure class="case-frame">
+        <div class="case-frame-media case-diagram-wrap">
+          <svg class="case-diagram" viewBox="0 0 960 416" role="img" aria-label="Cypherock dual-surface handshake and recovery flow: Lane A shows the CySync App guidance surface and Lane B shows the X1 Hardware control surface. App intent syncs 1:1 with X1 hardware and NFC card taps; verified handshakes pass to physical hardware sign-off and update the app receipt, while timeouts or USB drops preserve state, surface calm recovery guidance on the app, and retry from the last verified checkpoint without restarting the flow.">
+            <defs>
+              <pattern id="grid-cr-flow" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path class="dg-grid-line" d="M24 0H0V24"/>
+              </pattern>
+            </defs>
+
+            <!-- Background grid & corner registration marks -->
+            <rect class="dg-bg" width="960" height="416"/>
+            <rect width="960" height="416" fill="url(#grid-cr-flow)"/>
+            <g class="dg-reg" aria-hidden="true">
+              <path d="M14 20h12M20 14v12"/>
+              <path d="M934 20h12M940 14v12"/>
+              <path d="M934 396h12M940 390v12"/>
+              <path d="M14 396h12M20 390v12"/>
+            </g>
+
+            <!-- Plate header -->
+            <text class="dg-plate-meta" x="40" y="34">FIG 01.1 // DUAL-SURFACE HANDSHAKE &amp; RECOVERY</text>
+            <text class="dg-plate-meta" x="920" y="34" text-anchor="end">GUIDANCE (APP) · CONTROL (X1)</text>
+
+            <!-- Swimlane labels & boundary hairline -->
+            <text class="dg-plate-meta" x="40" y="64">LANE A · CYSYNC APP (GUIDANCE)</text>
+            <line class="dg-divider" x1="40" y1="190" x2="920" y2="190" stroke-dasharray="4 4"/>
+            <text class="dg-plate-meta" x="40" y="214">LANE B · X1 HARDWARE (CONTROL)</text>
+
+            <!-- Neutral wires: Happy path & 1:1 surface sync -->
+            <g class="dg-wires" aria-hidden="true">
+              <!-- 01 App Intent -> 02A Mirror Prompt -->
+              <path d="M216 115H268"/>
+              <path d="M263 110.5L269 115L263 119.5"/>
+
+              <!-- 02A Mirror Prompt <-> 02B X1 Handshake -->
+              <path d="M358 156V178"/>
+              <path d="M353.5 161L358 155L362.5 161"/>
+              <path d="M358 202V224"/>
+              <path d="M353.5 219L358 225L362.5 219"/>
+
+              <!-- 02B X1 Handshake -> 04B Physical Sign-Off (Pass rail) -->
+              <path d="M358 304V346H546"/>
+              <path d="M674 346H832V306"/>
+              <path d="M827.5 311L832 305L836.5 311"/>
+
+              <!-- 04B Physical Sign-Off -> 04A App Receipt -->
+              <path d="M832 226V202"/>
+              <path d="M832 178V156"/>
+              <path d="M827.5 161L832 155L836.5 161"/>
+            </g>
+
+            <!-- Signal wires: Fault detection & checkpoint retry loop -->
+            <g class="dg-wires-signal" aria-hidden="true">
+              <!-- 02B Handshake -> Edge Fault -->
+              <path d="M446 265H458"/>
+              <path d="M510 265H520"/>
+              <path d="M515 260.5L521 265L515 269.5"/>
+
+              <!-- Edge Fault -> 03 Safe Recovery on App -->
+              <path d="M610 226V202"/>
+              <path d="M610 178V156"/>
+              <path d="M605.5 161L610 155L614.5 161"/>
+
+              <!-- 03 Safe Recovery -> 02A Resume Checkpoint -->
+              <path d="M522 115H510"/>
+              <path d="M458 115H448"/>
+              <path d="M453 110.5L447 115L453 119.5"/>
+            </g>
+
+            <!-- Lane A Nodes: CySync App -->
+            <g class="dg-node">
+              <rect class="dg-box" x="40" y="76" width="176" height="78" rx="4"/>
+              <text class="dg-kicker" x="54" y="98">01 · APP INTENT</text>
+              <text class="dg-title" x="54" y="120">Explain Stakes</text>
+              <text class="dg-sub" x="54" y="139">Why tap is required</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="270" y="76" width="176" height="78" rx="4"/>
+              <text class="dg-kicker" x="284" y="98">02A · MIRROR PROMPT</text>
+              <text class="dg-title" x="284" y="120">Live X1 Guidance</text>
+              <text class="dg-sub" x="284" y="139">Matches X1 screen 1:1</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box dg-box-signal" x="522" y="76" width="176" height="78" rx="4"/>
+              <text class="dg-kicker dg-kicker-signal" x="536" y="98">03 · SAFE RECOVERY</text>
+              <text class="dg-title" x="536" y="120">Funds Untouched</text>
+              <text class="dg-sub" x="536" y="139">Calm copy · resume</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="744" y="76" width="176" height="78" rx="4"/>
+              <text class="dg-kicker" x="758" y="98">04A · APP RECEIPT</text>
+              <text class="dg-title" x="758" y="120">Verified State</text>
+              <text class="dg-sub" x="758" y="139">Logged post-sign-off</text>
+            </g>
+
+            <!-- Lane B Nodes: X1 Hardware Vault -->
+            <g class="dg-node">
+              <rect class="dg-box dg-box-core" x="270" y="226" width="176" height="78" rx="4"/>
+              <text class="dg-kicker" x="284" y="248">02B · HANDSHAKE</text>
+              <text class="dg-title" x="284" y="270">X1 Vault + NFC</text>
+              <text class="dg-sub" x="284" y="289">USB + card tap auth</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box dg-box-signal" x="522" y="226" width="176" height="78" rx="4"/>
+              <text class="dg-kicker dg-kicker-signal" x="536" y="248">EDGE FAULT</text>
+              <text class="dg-title" x="536" y="270">Timeout / Drop</text>
+              <text class="dg-sub" x="536" y="289">Unplug or tap fail</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box dg-box-core" x="744" y="226" width="176" height="78" rx="4"/>
+              <text class="dg-kicker" x="758" y="248">04B · FINAL GATE</text>
+              <text class="dg-title" x="758" y="270">Physical Sign-Off</text>
+              <text class="dg-sub" x="758" y="289">Device button confirm</text>
+              <!-- Gate mark echoing OrbitWatch & homepage exhibits -->
+              <circle class="dg-gate-ring" cx="900" cy="245" r="7.5"/>
+              <circle class="dg-gate-core" cx="900" cy="245" r="2.5"/>
+            </g>
+
+            <!-- Status & Transition Pills -->
+            <g class="dg-pill">
+              <rect x="320" y="178" width="76" height="24" rx="3"/>
+              <text x="358" y="194" text-anchor="middle">1:1 SYNC</text>
+            </g>
+
+            <g class="dg-pill">
+              <rect x="546" y="334" width="128" height="24" rx="3"/>
+              <text x="610" y="350" text-anchor="middle">PASS · VERIFIED</text>
+            </g>
+
+            <g class="dg-pill">
+              <rect x="798" y="178" width="68" height="24" rx="3"/>
+              <text x="832" y="194" text-anchor="middle">SIGNED</text>
+            </g>
+
+            <g class="dg-pill dg-pill-signal">
+              <rect x="458" y="253" width="52" height="24" rx="3"/>
+              <text x="484" y="269" text-anchor="middle">FAULT</text>
+            </g>
+
+            <g class="dg-pill dg-pill-signal">
+              <rect x="562" y="178" width="96" height="24" rx="3"/>
+              <text x="610" y="194" text-anchor="middle">STATE SAVED</text>
+            </g>
+
+            <g class="dg-pill dg-pill-signal">
+              <rect x="458" y="103" width="52" height="24" rx="3"/>
+              <text x="484" y="119" text-anchor="middle">RETRY</text>
+            </g>
+
+            <!-- Plate footer legend -->
+            <text class="dg-plate-meta" x="40" y="394">CHECKPOINT PRESERVED: FAILURES NEVER RESTART FLOW</text>
+            <text class="dg-plate-meta" x="920" y="394" text-anchor="end">IRREVERSIBLE GATE ON HARDWARE</text>
+          </svg>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.1</span>
+            <h3 class="case-frame-title">Mapping worst-case scenarios before drawing screens</h3>
+          </div>
+          <p class="case-frame-desc">
+            On our flagship crypto inheritance workflow, I deliberately paused the standard UI pipeline with the CEO. Because users were configuring worst-case scenarios for their life savings, we mapped every recovery failure, timeout, and beneficiary edge case into a complete interaction tree before touching visual polish.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Anxiety spikes whenever a recovery step fails to explain whether existing funds are still safe.</li>
+            <li><strong>Interaction fix:</strong> Every error branch states current asset safety first, then gives a single concrete recovery step.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 1.2: Shipped Desktop + Mobile Parity (2-up) -->
+      <figure class="case-frame">
+        <div class="case-frame-grid">
+          <div class="case-frame-media">
+            <img src="/assets/cysync-desktop.webp" width="1200" height="800" alt="CySync Desktop v2 Wallets view showing multi-vault sidebar, balance chart, and live asset sync states" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">01.2A</span>
+              <span>CySync Desktop v2 · Wallets</span>
+            </p>
+          </div>
+          <div class="case-frame-media">
+            <img src="/assets/cysync-mobile-v2.webp" width="1200" height="800" alt="CySync Mobile v2 showing Assets overview, Transaction History, and X1 NFC Card Tap verification" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">01.2B</span>
+              <span>CySync Mobile v2 · 1:1 Parity</span>
+            </p>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.2</span>
+            <h3 class="case-frame-title">CySync Desktop &amp; Mobile v2: dense capability without cognitive overload</h3>
+          </div>
+          <p class="case-frame-desc">
+            Designed CySync desktop from the ground up and independently took CySync Mobile v2 from a stripped-down companion to full 1:1 functional parity with desktop—restructuring dense multi-wallet data around contextual drawers and progressive disclosure so power users never lost capability on small screens.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Early mobile stripped out key flows, forcing users to switch devices mid-task.</li>
+            <li><strong>Interaction fix:</strong> Layered secondary telemetry behind focused triggers while keeping security checkpoints uncollapsed.</li>
+          </ul>
+        </figcaption>
+      </figure>
+      
+      <!-- Frame 1.3: Trust-Critical Signing (Desktop + Mobile) -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <img src="/assets/cysync-signing-flow.webp" width="1600" height="900" alt="CySync Desktop and Mobile live transaction signing screens mirroring X1 Vault verification steps" loading="lazy">
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">01.3</span>
+            <span>CySync Desktop &amp; Mobile · Hardware-Mirrored Signing</span>
+          </p>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.3</span>
+            <h3 class="case-frame-title">Mirroring physical verification step-by-step during irreversible transfers</h3>
+          </div>
+          <p class="case-frame-desc">
+            Sending funds from a cold vault is the highest-anxiety interaction in self-custody. Across both desktop and mobile, CySync mirrors the exact prompt active on the X1 Vault screen—tracking asset, recipient address, amount, fee, and passphrase verification line by line while keeping final confirmation anchored to the physical device.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Users hesitate mid-transfer when companion software goes static and leaves them guessing which prompt the hardware is waiting on.</li>
+            <li><strong>Interaction fix:</strong> Paired a live 1:1 device mirror with itemized checkmarks and a persistent address-verification reminder so guidance stays on screen while authority stays on hardware.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 1.4: Onboarding Card Verification & Error Recovery Taxonomy -->
+      <figure class="case-frame">
+        <div class="case-frame-stack">
+          <div class="case-frame-media">
+            <img src="/assets/cysync-error-context.webp" width="1600" height="900" alt="CySync Desktop onboarding screen showing an inline X1 Card #2 mismatch error with non-destructive Retry and Report actions" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">01.4A</span>
+              <span>Onboarding · Inline Card Mismatch in Context</span>
+            </p>
+          </div>
+
+          <div class="case-frame-grid-3">
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-1.webp" width="800" height="600" alt="CySync modal flagging unauthentic X1 Vault firmware error 0x2456 with Reset and Cancel options" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4B</span>
+                <span>Firmware Integrity · Reset</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-2.webp" width="800" height="600" alt="CySync modal explaining X1 Vault server authentication failure with reconnect and Retry guidance" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4C</span>
+                <span>Server Fault · Reconnect</span>
+              </p>
+            </div>
+
+            <div class="case-frame-media">
+              <img src="/assets/cysync-error-state-3.webp" width="800" height="600" alt="CySync hard-stop modal for ATECC secure-element firmware failure routing directly to support" loading="lazy">
+              <p class="case-subcaption">
+                <span class="case-subcaption-id">01.4D</span>
+                <span>ATECC Fault · Hard Stop</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">01.4</span>
+            <h3 class="case-frame-title">Calibrating error recovery from inline retry to hardware hard-stop</h3>
+          </div>
+          <p class="case-frame-desc">
+            During hardware onboarding, treating every failure the same either causes unnecessary panic or lets users retry past a real security fault. CySync separates recoverable physical slips from integrity failures—keeping card mismatches inline without losing progress, guiding firmware resets or USB reconnects where safe, and stripping away the retry button entirely on ATECC secure-element faults.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Generic error codes during first-time setup leave buyers unable to tell a simple NFC slip from a compromised device.</li>
+            <li><strong>Interaction fix:</strong> Mapped every hardware and server fault to a single proportional action—inline <em>Retry</em>, controlled <em>Reset</em>, guided reconnect, or an unambiguous <em>Report</em> hard-stop.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <nav class="link-container case-links" aria-label="Cypherock live links">
+      <a class="link-secondary" href="https://cypherock.com/" target="_blank" rel="noopener noreferrer">Cypherock ↗</a>
+      <a class="link-secondary" href="https://www.cypherock.com/get-started-x1" target="_blank" rel="noopener noreferrer">CySync Desktop ↗</a>
+      <a class="link-secondary" href="https://apps.apple.com/in/app/cypherock-cysync-crypto-wallet/id6743165054" target="_blank" rel="noopener noreferrer">CySync iOS ↗</a>
+    </nav>
+  </section>
+
+  <!-- 02 OrbitWatch ─────────────────────────────────────────────── -->
+  <section class="section section-case" id="orbitwatch" aria-labelledby="orbitwatch-h">
+    <div class="section-head">
+      <span class="label">02 / OrbitWatch</span>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="label label-count">2026</span>
+    </div>
+
+    <header class="case-header">
+      <p class="role-meta"><span class="role-title">Consulting VP of Design</span> · <span class="role-years">Stealth Defense AI &amp; Geospatial Intelligence</span></p>
+      <h2 class="case-title" id="orbitwatch-h">Architecting <em class="em-lc">zero-error tactical UI</em> for an autonomous geospatial AI engine.</h2>
+      <p class="case-intro">
+        OrbitWatch ingests Synthetic Aperture Radar (SAR) satellite feeds through a multimodal AI pipeline to establish verified Physical Truth against spoofed AIS transponders and manipulated stockpile reports. As Consulting VP of Design, I defined the foundational interface architecture for the Gap Engine (Next.js, Mapbox) and codified the Human-Autonomy Teaming (HAT) rules that govern how analysts evaluate uncertain, high-latency AI outputs.
+      </p>
+
+      <p class="case-notice">
+        <strong>Confidentiality note:</strong> Abstracted from a stealth engagement. First-pass tactical layouts, flows, and component states below use synthetic coordinates and sanitized telemetry.
+      </p>
+    </header>
+
+    <!-- UX Anatomy -->
+    <div class="ux-block">
+      <p class="ux-block-label">UX Anatomy · Designing for AI uncertainty &amp; high latency</p>
+      <div class="ux-anatomy">
+        <div class="ux-cell">
+          <!-- 1. Broken mental model -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M8.25 4H4.25a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4"/>
+              <path d="M11.75 6h4a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-4"/>
+              <path class="ux-icon-accent" d="M10 2.5v3M10 8.5v3M10 14.5v3"/>
+            </svg>
+            <span>Broken mental model</span>
+          </h3>
+          <p>Analysts instinctively read a map as live real-time truth and treat a clean AI label as settled fact. Neither holds when satellite passes are asynchronous and radar-vision models carry variable confidence.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 2. Where users broke -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M10 3.25 2.75 16h14.5L10 3.25z"/>
+              <path class="ux-icon-accent" d="M10 8v3.75"/>
+              <circle class="ux-icon-dot" cx="10" cy="14" r="0.9"/>
+            </svg>
+            <span>Where users broke</span>
+          </h3>
+          <p>Cognitive paralysis under raw radar data lakes, "cry-wolf" fatigue from unfiltered anomaly alerts, and false trust (or total abandonment) whenever a model returned low-confidence outputs or stalled behind an unexplained spinner.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 3. Shortcut I rejected -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M3 10h13.5M13 6.5 16.5 10 13 13.5"/>
+              <path class="ux-icon-accent" d="M6.75 15.5 12.75 4.5"/>
+            </svg>
+            <span>Shortcut I rejected</span>
+          </h3>
+          <p>Autonomous AI resolution, generic loading spinners that mask stale satellite data, or collapsing intelligence likelihood and model confidence into a single polished summary sentence.</p>
+        </div>
+        <div class="ux-cell">
+          <!-- 4. Interaction mechanics -->
+          <h3>
+            <svg class="ux-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M2.5 6.5h3M9.5 6.5h8M2.5 13.5h8M14.5 13.5h3"/>
+              <circle class="ux-icon-accent" cx="7.5" cy="6.5" r="2"/>
+              <circle cx="12.5" cy="13.5" r="2"/>
+            </svg>
+            <span>Interaction mechanics</span>
+          </h3>
+          <p>Pinned all headlines to physical acquisition time (<code>T_acq</code>), enforced elapsed-time latency visibility (<em>silence never means safe</em>), and built tiered confidence gates so AI computes and recommends while the operator inspects raw evidence and holds the final gate.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Edge-Case State Strip -->
+    <div class="ux-block">
+      <p class="ux-block-label">Edge-Case Flow · Delayed satellite pass + low-confidence Dark Anomaly</p>
+      <ol class="flow-strip">
+        <li class="flow-step">
+          <span class="flow-num">01 / Stale window</span>
+          <p class="flow-title">Expose latency (Principle P7)</p>
+          <p class="flow-desc">No spinner without an elapsed timer. Viewport displays last verified pass and live signal age—silence never implies clear waters.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">02 / Ingestion</span>
+          <p class="flow-title">Pin physical capture (T_acq)</p>
+          <p class="flow-desc">Alert headline anchors strictly to radar acquisition UTC, separate from AI processing time (T_ready), preventing stale calls.</p>
+        </li>
+        <li class="flow-step is-edge">
+          <span class="flow-num">03 / Low confidence (&lt;60%)</span>
+          <p class="flow-title">Graceful Failure degradation</p>
+          <p class="flow-desc">AI steps back instead of guessing—suppressing auto-alerts, surfacing uncertainty explicitly, and dropping cleanly to raw radar evidence.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">04 / Final gate</span>
+          <p class="flow-title">Operator inspection &amp; call</p>
+          <p class="flow-desc">Heavy sensor layers expand on demand (Double-Bounce / shadow metrics); human analyst confirms or dismisses the Dark Asset.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Visual Frames -->
+    <div class="case-frames">
+
+      <!-- Frame 2.1: Confidence & Decision Flow Matrix -->
+      <figure class="case-frame">
+        <div class="case-frame-media case-diagram-wrap">
+          <svg class="case-diagram" viewBox="0 0 960 400" role="img" aria-label="OrbitWatch Gap Engine flow: SAR satellite radar feeds and public AIS broadcasts converge into the Gap Engine comparison layer, routing outputs across three confidence tiers—greater than 90 percent logged passively, 60 to 89 percent routed to a human operator binary gate, and under 60 percent triggering Graceful Failure to suppress auto-alerts and expose raw SAR evidence.">
+            <defs>
+              <pattern id="grid-ow-flow" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path class="dg-grid-line" d="M24 0H0V24"/>
+              </pattern>
+            </defs>
+
+            <!-- Background grid & corner registration marks -->
+            <rect class="dg-bg" width="960" height="400"/>
+            <rect width="960" height="400" fill="url(#grid-ow-flow)"/>
+            <g class="dg-reg" aria-hidden="true">
+              <path d="M14 20h12M20 14v12"/>
+              <path d="M934 20h12M940 14v12"/>
+              <path d="M934 380h12M940 374v12"/>
+              <path d="M14 380h12M20 374v12"/>
+            </g>
+
+            <!-- Plate header -->
+            <text class="dg-plate-meta" x="40" y="34">FIG 02.1 // GAP ENGINE CONFIDENCE ROUTING</text>
+            <text class="dg-plate-meta" x="920" y="34" text-anchor="end">T_ACQ PINNED · RULE COPY-2</text>
+
+            <!-- Connectors: Ingestion -> Gap Engine -->
+            <g class="dg-wires" aria-hidden="true">
+              <path d="M228 134H260V200H294"/>
+              <path d="M228 266H260V200"/>
+              <circle class="dg-joint" cx="260" cy="200" r="3"/>
+              <path d="M289 195.5L295 200L289 204.5"/>
+
+              <!-- Gap Engine -> Tier 1 & Tier 2 -->
+              <path d="M500 200H536V98H552"/>
+              <path d="M620 98H642"/>
+              <path d="M637 93.5L643 98L637 102.5"/>
+
+              <path d="M536 200H552"/>
+              <path d="M620 200H642"/>
+              <path d="M637 195.5L643 200L637 204.5"/>
+
+              <circle class="dg-joint" cx="536" cy="200" r="3"/>
+            </g>
+
+            <!-- Connector: Gap Engine -> Tier 3 (Signal branch) -->
+            <g class="dg-wires-signal" aria-hidden="true">
+              <path d="M536 200V302H552"/>
+              <path d="M620 302H642"/>
+              <path d="M637 297.5L643 302L637 306.5"/>
+            </g>
+
+            <!-- Column 1: Dual Ingestion -->
+            <g class="dg-node">
+              <rect class="dg-box" x="40" y="92" width="188" height="84" rx="4"/>
+              <text class="dg-kicker" x="54" y="114">01A · PHYSICAL TRUTH</text>
+              <text class="dg-title" x="54" y="138">SAR Satellite Feed</text>
+              <text class="dg-sub" x="54" y="158">All-weather radar</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="40" y="224" width="188" height="84" rx="4"/>
+              <text class="dg-kicker" x="54" y="246">01B · REPORTED REALITY</text>
+              <text class="dg-title" x="54" y="270">Public AIS / GPS</text>
+              <text class="dg-sub" x="54" y="290">Transponder feeds</text>
+            </g>
+
+            <!-- Column 2: Gap Engine Comparison Core -->
+            <g class="dg-node">
+              <rect class="dg-box dg-box-core" x="296" y="116" width="204" height="168" rx="4"/>
+              <text class="dg-kicker" x="312" y="140">02 · COMPARISON LAYER</text>
+              <text class="dg-title dg-title-lg" x="312" y="166">Gap Engine</text>
+              <line class="dg-divider" x1="312" y1="181" x2="484" y2="181"/>
+              <text class="dg-spec" x="312" y="203">· SAR vs. AIS diff</text>
+              <text class="dg-spec" x="312" y="225">· Confidence scoring</text>
+              <text class="dg-spec" x="312" y="247">· Pin T_acq (UTC)</text>
+              <text class="dg-spec" x="312" y="269">· Alert budget gate</text>
+            </g>
+
+            <!-- Threshold Pills -->
+            <g class="dg-pill">
+              <rect x="552" y="86" width="68" height="24" rx="3"/>
+              <text x="586" y="102" text-anchor="middle">&gt; 90%</text>
+            </g>
+            <g class="dg-pill">
+              <rect x="552" y="188" width="68" height="24" rx="3"/>
+              <text x="586" y="204" text-anchor="middle">60–89%</text>
+            </g>
+            <g class="dg-pill dg-pill-signal">
+              <rect x="552" y="290" width="68" height="24" rx="3"/>
+              <text x="586" y="306" text-anchor="middle">&lt; 60%</text>
+            </g>
+
+            <!-- Column 3: Three Confidence-Gated UI Outcomes -->
+            <g class="dg-node">
+              <rect class="dg-box" x="644" y="58" width="276" height="80" rx="4"/>
+              <text class="dg-kicker" x="660" y="80">TIER 1 · PASSIVE FEED</text>
+              <text class="dg-title" x="660" y="102">Autonomous Log</text>
+              <text class="dg-sub" x="660" y="122">Verified traffic · zero interruption</text>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box" x="644" y="160" width="276" height="80" rx="4"/>
+              <text class="dg-kicker" x="660" y="182">TIER 2 · HUMAN GATE</text>
+              <text class="dg-title" x="660" y="204">Operator Binary Review</text>
+              <text class="dg-sub" x="660" y="224">Pauses for verify / dismiss call</text>
+              <!-- Gate mark echoing homepage HAT Boundary exhibit -->
+              <circle class="dg-gate-ring" cx="894" cy="200" r="9"/>
+              <circle class="dg-gate-core" cx="894" cy="200" r="3"/>
+            </g>
+
+            <g class="dg-node">
+              <rect class="dg-box dg-box-signal" x="644" y="262" width="276" height="80" rx="4"/>
+              <text class="dg-kicker dg-kicker-signal" x="660" y="284">TIER 3 · GRACEFUL FAILURE</text>
+              <text class="dg-title" x="660" y="306">Suppress Alert → Raw SAR</text>
+              <text class="dg-sub" x="660" y="326">AI steps back · raw evidence exposed</text>
+            </g>
+
+            <!-- Plate footer legend -->
+            <text class="dg-plate-meta" x="40" y="376">BOUNDARY: HUMAN PERMANENTLY HOLDS THE FINAL GATE</text>
+            <text class="dg-plate-meta" x="920" y="376" text-anchor="end">NO AUTO-DECIDE · PRINCIPLE P7</text>
+          </svg>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.1</span>
+            <h3 class="case-frame-title">Calibrating autonomy before designing a single alert card</h3>
+          </div>
+          <p class="case-frame-desc">
+            Instead of treating every AI output as a uniform notification, I defined a strict three-tier interaction boundary: high-confidence matches (&gt;90%) log passively to protect attention; mid-confidence anomalies (60–89%) pause for a fast binary operator review; low-confidence outputs (&lt;60%) trigger Graceful Failure and hand raw evidence straight to the analyst.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>User friction:</strong> Uniform alerts force analysts to audit routine matches and ignore real threats under fatigue.</li>
+            <li><strong>Interaction fix:</strong> Confidence tiers control UI interruption directly—enforcing alert budgets against the cry-wolf effect.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 2.2: First-Pass Spatial Viewport (Live Dashboard + SAR Drawer) -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <img src="/assets/orbitwatch-spatial-viewport.webp" width="1600" height="900" alt="OrbitWatch dark-mode SAR GEOINT terminal showing Strait of Hormuz AOI, live satellite constellation status, active Vessel Alpha dark-ship alert, and docked SAR target chip drawer" loading="lazy">
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">02.2</span>
+            <span>Gap Engine · Spatial Viewport &amp; Live Target Inspector</span>
+          </p>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.2</span>
+            <h3 class="case-frame-title">Surfacing dark anomalies against verified traffic without map saturation</h3>
+          </div>
+          <p class="case-frame-desc">
+            Built directly in code to test visual hierarchy under live telemetry density, the spatial terminal pairs persistent constellation status with strict visual triage. Correlated AIS vessels recede into muted greens while non-cooperative radar returns pull immediate focus—opening a docked evidence drawer with acquisition timing, raw SAR chip diagnostics, and an explicit human escalation gate.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operator friction:</strong> Dense maritime radar plots blur verified hulls with dark ships and hide whether a reading reflects current position or an older satellite pass.</li>
+            <li><strong>Interaction fix:</strong> Anchored alerts to satellite acquisition time, kept verified traffic visually recessive, and tied every anomaly directly to its underlying SAR chip before human escalation.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 2.3: Multimodal SAR Evidence + Human-Reviewed Alert Triage -->
+      <figure class="case-frame">
+        <div class="case-frame-grid">
+          <div class="case-frame-media">
+            <img src="/assets/orbitwatch-sar-evidence.webp" width="1200" height="800" alt="Side-by-side OrbitWatch SAR evidence drawers comparing maritime Vessel Alpha azimuth smear against terrestrial Cezi Island Tank 14 volumetric shadow drawdown" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">02.3A</span>
+              <span>Sea &amp; Land · Multimodal SAR Evidence</span>
+            </p>
+          </div>
+
+          <div class="case-frame-media">
+            <img src="/assets/orbitwatch-tactical-reports.webp" width="1200" height="800" alt="OrbitWatch Tactical Reports feed triaged by Critical, Elevated, and Routine severity with human watch-officer review attribution and direct plot links" loading="lazy">
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">02.3B</span>
+              <span>Tactical Reports · Human-Gated Triage</span>
+            </p>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.3</span>
+            <h3 class="case-frame-title">Translating radar physics into auditable, human-reviewed intelligence</h3>
+          </div>
+          <p class="case-frame-desc">
+            Across both maritime and terrestrial domains, OrbitWatch surfaces the physical scattering evidence behind every AI conclusion—whether azimuth Doppler smearing on a dark high-speed vessel or crescent shadow depth on a floating-roof crude tank. Machine-generated tactical assessments enter a severity-budgeted feed where every finding traces back to a pixel coordinate and requires watch-officer review before release.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operator friction:</strong> Black-box AI alerts trigger either blind acceptance or cry-wolf fatigue when analysts cannot inspect why a model flagged an asset.</li>
+            <li><strong>Interaction fix:</strong> Paired every assessment with its physical SAR crop, explicit likelihood framing, named human review sign-off, and one-click traceability back to the spatial plot.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 2.4: Pipeline Observability & Model Guardrails -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <img src="/assets/orbitwatch-model-registry.webp" width="1600" height="900" alt="OrbitWatch R&D Lab showing the 8-stage SAR processing chain, 105-second latency budget, CFAR-Net v4.2, ShadowNet v2.8, and Gemini 2.5 Flash schema-locked guardrails" loading="lazy">
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">02.4</span>
+            <span>R&amp;D Lab · Latency Budget &amp; Model Registry</span>
+          </p>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">02.4</span>
+            <h3 class="case-frame-title">Exposing pipeline latency and model guardrails as first-class UI</h3>
+          </div>
+          <p class="case-frame-desc">
+            In high-stakes AI products, trust breaks down when inference latency and model limits live only in backend logs. The Architecture &amp; Model Registry exposes the full eight-stage downlink-to-desk chain, per-stage latency budget, and live evaluation metrics—making recall, false-alarm rejection, and schema-locked LLM hallucination controls visible directly inside the operator workspace.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operator friction:</strong> Analysts cannot calibrate trust in AI-synthesized reports when detection thresholds, inference delays, and grounding constraints are hidden.</li>
+            <li><strong>Interaction fix:</strong> Surfaced end-to-end latency budgets (105 s total) alongside versioned model cards (CFAR-Net, ShadowNet, and schema-locked report synthesis) so system limits stay legible at a glance.</li>
+          </ul>
+        </figcaption>
+      </figure>      
+
+    </div>
+
+    <nav class="link-container case-links" aria-label="OrbitWatch artifacts">
+      <a class="link-secondary" href="/OrbitWatch.html" target="_blank" rel="noopener noreferrer">View Full HAT Boundary Specification (PDF) ↗</a>
+    </nav>
+  </section>
+
+  <!-- 03 VikSchema ──────────────────────────────────────────────── -->
+  <section class="section section-case" id="vikschema" aria-labelledby="vikschema-h">
+    <div class="section-head">
+      <span class="label">03 / VikSchema</span>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="label label-count">2024 – 2026</span>
+    </div>
+
+    <header class="case-header">
+      <p class="role-meta"><span class="role-title">Systems Architecture</span> · <span class="role-years">Deployed as Cypherock v2 Design System</span></p>
+      <h2 class="case-title" id="vikschema-h">Organizing design systems by <em>responsibility</em> so lean teams ship fast across products and brands.</h2>
+      <p class="case-intro">
+        As Cypherock expanded across desktop software, mobile parity, marketing web, external contractors, and B2B white-labeling, our v1 component library began tangling layout, visual styling, and business logic together. I architected VikSchema to separate every interface concern into isolated layers with one-way dependencies and a 1:1 mapping between Figma and production code.
+      </p>
+
+      <dl class="case-metrics">
+        <div>
+          <dt>Architecture</dt>
+          <dd>4 isolated layers</dd>
+        </div>
+        <div>
+          <dt>Shipping cadence</dt>
+          <dd>Fortnightly (3 yrs)</dd>
+        </div>
+        <div>
+          <dt>Engineering sync</dt>
+          <dd>1:1 token parity</dd>
+        </div>
+        <div>
+          <dt>Multi-brand proof</dt>
+          <dd>Cypherock + Odix Pay</dd>
+        </div>
+      </dl>
+    </header>
+
+    <!-- UX & Systems Anatomy -->
+    <div class="ux-block">
+      <p class="ux-block-label">System Anatomy · Eliminating UI drift &amp; handoff bottlenecks</p>
+      <div class="ux-anatomy">
+        <div class="ux-cell">
+          <h3>Broken system model</h3>
+          <p>Traditional atomic libraries group components by visual size (atoms, molecules, organisms) while mixing structure, colors, and spacing inside the same variant, so a single theme or layout tweak triggers cascading regressions.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Where teams broke</h3>
+          <p>Engineers rebuilt UI patterns from scratch because Figma layers didn't match code boundaries, external contractors introduced subtle visual drift, and B2B white-labeling risked duplicating the entire component tree.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>Shortcut I rejected</h3>
+          <p>Adding heavy manual design-review gates or building a bloated 400-variant Figma library that looks comprehensive in a showcase but slows down everyday feature delivery.</p>
+        </div>
+        <div class="ux-cell">
+          <h3>System mechanics</h3>
+          <p>Separated every component into four independent layers, <em>Structure, Styling, Layout,</em> and <em>Context</em>, with one-way dependency flow, progressive tokens, and automated spec generation via <strong>Handsoff</strong>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4-Layer Dependency Strip -->
+    <div class="ux-block">
+      <p class="ux-block-label">Dependency Flow · How one component scales across surfaces &amp; brands</p>
+      <ol class="flow-strip">
+        <li class="flow-step">
+          <span class="flow-num">01 / Structure</span>
+          <p class="flow-title">Semantic anatomy &amp; states</p>
+          <p class="flow-desc">Defines interactive slots, accessibility roles, and state logic once—locked identically across desktop, mobile, and partner skins.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">02 / Styling</span>
+          <p class="flow-title">Progressive token tiers</p>
+          <p class="flow-desc">Maps primitive values to semantic surface, ink, and status tokens so visual themes swap cleanly without touching component structure.</p>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">03 / Layout</span>
+          <p class="flow-title">Container &amp; density rules</p>
+          <p class="flow-desc">Governs spacing, alignment, and responsive breakpoints independently, allowing dense desktop tables and compact mobile drawers to share logic.</p>
+        </li>
+        <li class="flow-step is-edge">
+          <span class="flow-num">04 / Context override</span>
+          <p class="flow-title">Multi-brand &amp; domain skinning</p>
+          <p class="flow-desc">Applies product- or partner-specific overrides (such as Odix Pay white-labeling) at the outer edge without forking core code.</p>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Visual Frames -->
+    <div class="case-frames">
+
+      <!-- Frame 3.1: Inline SVG Architecture Schematic -->
+      <figure class="case-frame">
+        <div class="case-frame-media case-diagram-wrap">
+          <svg class="case-diagram" viewBox="0 0 1120 430" role="img" aria-labelledby="vikschema-svg-title">
+            <title id="vikschema-svg-title">VikSchema four-layer responsibility architecture flowing from Structure, Styling, Layout, and Context into CySync Desktop, CySync Mobile v2, Web, and Odix Pay white-label surfaces</title>
+
+            <rect class="dg-bg" x="0" y="0" width="1120" height="430"/>
+
+            <g class="dg-grid-line">
+              <path d="M0 86H1120M0 172H1120M0 258H1120M0 344H1120"/>
+              <path d="M224 0V430M448 0V430M672 0V430M896 0V430"/>
+            </g>
+
+            <text class="dg-plate-meta" x="32" y="34">PLATE 03.1 · RESPONSIBILITY-DRIVEN ARCHITECTURE &amp; ONE-WAY DEPENDENCY FLOW</text>
+
+            <!-- Connectors between 4 layers -->
+            <g class="dg-wires">
+              <path d="M236 165H268"/>
+              <path d="M468 165H500"/>
+              <path d="M700 165H732"/>
+            </g>
+            <g class="dg-wires-signal">
+              <path d="M932 165H964"/>
+            </g>
+
+            <!-- Layer 01: Structure -->
+            <rect class="dg-box dg-box-core" x="36" y="76" width="200" height="178" rx="2"/>
+            <text class="dg-kicker" x="52" y="102">LAYER 01 · BASE</text>
+            <text class="dg-title dg-title-lg" x="52" y="126">Structure</text>
+            <line class="dg-divider" x1="52" y1="140" x2="220" y2="140"/>
+            <text class="dg-spec" x="52" y="164">· Semantic slots</text>
+            <text class="dg-spec" x="52" y="186">· Interaction states</text>
+            <text class="dg-spec" x="52" y="208">· Keyboard &amp; a11y</text>
+            <text class="dg-spec" x="52" y="230">· Zero visual opinion</text>
+
+            <!-- Layer 02: Styling -->
+            <rect class="dg-box" x="268" y="76" width="200" height="178" rx="2"/>
+            <text class="dg-kicker" x="284" y="102">LAYER 02 · TOKENS</text>
+            <text class="dg-title dg-title-lg" x="284" y="126">Styling</text>
+            <line class="dg-divider" x1="284" y1="140" x2="452" y2="140"/>
+            <text class="dg-spec" x="284" y="164">· Primitive → semantic</text>
+            <text class="dg-spec" x="284" y="186">· Surface &amp; ink roles</text>
+            <text class="dg-spec" x="284" y="208">· Status &amp; risk tiers</text>
+            <text class="dg-spec" x="284" y="230">· 1:1 CSS/JSON parity</text>
+
+            <!-- Layer 03: Layout -->
+            <rect class="dg-box" x="500" y="76" width="200" height="178" rx="2"/>
+            <text class="dg-kicker" x="516" y="102">LAYER 03 · GEOMETRY</text>
+            <text class="dg-title dg-title-lg" x="516" y="126">Layout</text>
+            <line class="dg-divider" x1="516" y1="140" x2="684" y2="140"/>
+            <text class="dg-spec" x="516" y="164">· Spatial scale &amp; rhythm</text>
+            <text class="dg-spec" x="516" y="186">· Density modes</text>
+            <text class="dg-spec" x="516" y="208">· Responsive containers</text>
+            <text class="dg-spec" x="516" y="230">· Desktop ↔ Mobile</text>
+
+            <!-- Layer 04: Context -->
+            <rect class="dg-box dg-box-signal" x="732" y="76" width="200" height="178" rx="2"/>
+            <text class="dg-kicker dg-kicker-signal" x="748" y="102">LAYER 04 · EDGE</text>
+            <text class="dg-title dg-title-lg" x="748" y="126">Context</text>
+            <line class="dg-divider" x1="748" y1="140" x2="916" y2="140"/>
+            <text class="dg-spec" x="748" y="164">· Brand token swaps</text>
+            <text class="dg-spec" x="748" y="186">· Domain overrides</text>
+            <text class="dg-spec" x="748" y="208">· White-label themes</text>
+            <text class="dg-spec" x="748" y="230">· Zero core forks</text>
+
+            <!-- Output Gate -->
+            <circle class="dg-gate-ring" cx="984" cy="165" r="18"/>
+            <circle class="dg-gate-core" cx="984" cy="165" r="5"/>
+            <text class="dg-kicker" x="954" y="204">1:1 PARITY</text>
+
+            <!-- Bottom Target Surfaces -->
+            <line class="dg-divider" x1="36" y1="292" x2="1084" y2="292"/>
+            <text class="dg-kicker" x="36" y="318">DEPLOYED SURFACES · SINGLE SYSTEM FOUNDATION</text>
+
+            <g class="dg-pill">
+              <rect x="36" y="334" width="242" height="44" rx="2"/>
+              <text x="54" y="361">01 · CYSYNC DESKTOP V2</text>
+
+              <rect x="298" y="334" width="242" height="44" rx="2"/>
+              <text x="316" y="361">02 · CYSYNC MOBILE V2</text>
+
+              <rect x="560" y="334" width="242" height="44" rx="2"/>
+              <text x="578" y="361">03 · CYPHEROCK.COM WEB</text>
+            </g>
+            <g class="dg-pill dg-pill-signal">
+              <rect x="822" y="334" width="262" height="44" rx="2"/>
+              <text x="840" y="361">04 · ODIX PAY WHITE-LABEL</text>
+            </g>
+          </svg>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">03.1</span>
+            <h3 class="case-frame-title">One-way dependency layers with 1:1 engineering parity</h3>
+          </div>
+          <p class="case-frame-desc">
+            By strictly isolating semantic structure from visual tokens, spatial layout, and brand context, teams can modify themes, adapt density across desktop and mobile, or skin an entire partner brand without touching underlying interaction logic.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>System friction:</strong> Mixing styling and layout rules inside base components creates brittle variants that break during engineering handoff.</li>
+            <li><strong>Architecture fix:</strong> Enforced strict layer boundaries so Figma components and React/TypeScript primitives share identical names and props.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 3.2: Token Architecture + Handsoff Documentation (2-up) -->
+      <figure class="case-frame">
+        <div class="case-frame-grid">
+          <div class="case-frame-media">
+            <!-- <img src="/assets/vikschema-tokens.webp" width="1200" height="800" alt="VikSchema progressive design tokens and component layer breakdown in Figma" loading="lazy"> -->
+            <div class="case-placeholder is-dark">
+              <span class="case-placeholder-tag">Frame 03.2A · 1200 × 800</span>
+              <p>Progressive Token Hierarchy &amp; Component Layer Anatomy</p>
+            </div>
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">03.2A</span>
+              <span>VikSchema · Token &amp; Layer Spec</span>
+            </p>
+          </div>
+
+          <div class="case-frame-media">
+            <!-- <img src="/assets/vikschema-handsoff.webp" width="1200" height="800" alt="Handsoff custom Figma plugin auto-generating component documentation from live component layers" loading="lazy"> -->
+            <div class="case-placeholder is-dark">
+              <span class="case-placeholder-tag">Frame 03.2B · 1200 × 800</span>
+              <p>Handsoff Plugin · Automated Component Documentation</p>
+            </div>
+            <p class="case-subcaption">
+              <span class="case-subcaption-id">03.2B</span>
+              <span>Handsoff · Live Spec Generation</span>
+            </p>
+          </div>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">03.2</span>
+            <h3 class="case-frame-title">Eliminating stale design specs with progressive tokens and automated docs</h3>
+          </div>
+          <p class="case-frame-desc">
+            Design systems fail when documentation drifts out of sync with live components. Alongside VikSchema's progressive token architecture, I coded <strong>Handsoff</strong>—a custom Figma plugin that reads component layers directly and generates up-to-date engineering specs automatically.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Operational friction:</strong> Manual redlines and static wiki docs become obsolete within weeks on a fortnightly shipping cadence.</li>
+            <li><strong>Tooling fix:</strong> Coupled responsibility-driven layers with automated spec extraction so engineers and contractors always build from the source of truth.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <!-- Frame 3.3: Multi-Brand & Multi-Surface Proof -->
+      <figure class="case-frame">
+        <div class="case-frame-media">
+          <!-- <img src="/assets/vikschema-multibrand.webp" width="1600" height="900" alt="Side-by-side comparison of Cypherock and Odix Pay white-label interfaces built on VikSchema" loading="lazy"> -->
+          <div class="case-placeholder is-dark">
+            <span class="case-placeholder-tag">Frame 03.3 · 1600 × 900</span>
+            <p>Multi-Brand Proof · Cypherock vs. Odix Pay White-Label</p>
+          </div>
+          <p class="case-subcaption">
+            <span class="case-subcaption-id">03.3</span>
+            <span>Multi-Brand Scale · Cypherock &amp; Odix Pay</span>
+          </p>
+        </div>
+
+        <figcaption class="case-frame-body">
+          <div class="case-frame-head">
+            <span class="ex-num">03.3</span>
+            <h3 class="case-frame-title">Commercial proof: powering a second B2B brand without rewriting core UX</h3>
+          </div>
+          <p class="case-frame-desc">
+            When Cypherock launched its B2B white-label program for <strong>Odix Pay</strong>, VikSchema's Context layer allowed us to re-skin the companion software and product experience cleanly—proving the architecture could carry multiple brands while preserving trust-critical security flows.
+          </p>
+          <ul class="case-annotations">
+            <li><strong>Commercial constraint:</strong> Deliver a custom-branded B2B partner ecosystem without slowing down core product releases.</li>
+            <li><strong>System outcome:</strong> Swapped Layer 02/04 brand tokens while keeping Layer 01 security state machines untouched.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <nav class="link-container case-links" aria-label="VikSchema links">
+      <a class="link-secondary" href="/#vikschema-studio">View VikSchema on Homepage ↗</a>
+    </nav>
+  </section>
+
+  <!-- Footer ────────────────────────────────────────────────────── -->
+  <footer class="section section-footer" id="briefing">
+    <div class="section-head">
+      <span class="label">Briefing</span>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+
+    <p class="closing">Built on structure, not improvisation.</p>
+
+    <div class="links">
+      <a class="link-primary" href="/briefing.html" target="_blank" rel="noopener noreferrer">
+        <svg class="doc-glyph" viewBox="0 0 20 24" aria-hidden="true" focusable="false">
+          <path d="M2.5 1.5h9l6 6v15h-15z"/>
+          <path d="M11.5 1.5v6h6"/>
+          <path class="doc-rule" d="M6 13h8M6 17h5"/>
+        </svg>
+        <span class="link-text">View Full Executive Briefing (PDF)</span>
+        <svg class="link-go" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <path d="M6 14 14 6M7.5 6H14v6.5"/>
+        </svg>
+      </a>
+
+      <a class="link-secondary" href="/linkedin.html" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+
+    <div class="colophon">
+      <span>© 2026 Vik Al</span>
+      <span>Designed and built end to end</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="/main.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2807b06324a9421eb3d73e0c236d337a"}'></script>
+</body>
+</html>
