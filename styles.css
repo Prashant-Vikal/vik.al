@@ -1186,6 +1186,18 @@ guides { display: none; }
   margin-bottom: 0;
 }
 
+@media (min-width: 760px) {
+  .case-register a {
+    grid-template-columns: 3rem minmax(9.5rem, 12rem) minmax(0, 1fr) 9.5rem 1.25rem;
+    align-items: center;
+  }
+
+  .case-register .reg-cat,
+  .case-register .reg-status {
+    white-space: nowrap;
+  }
+}
+
 .section-case {
   border-top: 1px solid var(--rule);
 }
@@ -1714,4 +1726,52 @@ guides { display: none; }
   align-items: center;
   gap: .85rem;
   color: var(--signal);
+}
+
+
+/* Floating back-to-top pill (case-studies.html) */
+.back-to-top {
+  position: fixed;
+  z-index: 15;
+  right: var(--pad);
+  bottom: clamp(1.25rem, 3vw, 2rem);
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .5rem .85rem;
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: var(--fs-label);
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  text-decoration: none;
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity .25s var(--ease), transform .25s var(--ease),
+    border-color .2s, color .2s;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.back-to-top:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top {
+    transition: none;
+    transform: none;
+  }
 }

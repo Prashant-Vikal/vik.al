@@ -244,6 +244,7 @@
   var sections = [];
 
   Array.prototype.forEach.call(navLinks, function (link) {
+    if (link.getAttribute("aria-current") === "page") return;
     var href = link.getAttribute("href");
     if (!href || href.charAt(0) !== "#") return;
     var section = document.querySelector(href);
@@ -338,4 +339,25 @@
   /* Honour the motion preference the browser reports. */
 
   if (reduced.matches) root.style.scrollBehavior = "auto";
+
+  /* --- Smooth anchors ---------------------------------------------------- */
+  /* Honour the motion preference the browser reports. */
+
+  if (reduced.matches) root.style.scrollBehavior = "auto";
+
+  /* --- Back to top (case-studies.html) ----------------------------------- */
+  var backToTop = document.getElementById("back-to-top");
+
+  if (backToTop) {
+    var toggleBackToTop = function () {
+      if (window.scrollY > 650) {
+        backToTop.classList.add("is-visible");
+      } else {
+        backToTop.classList.remove("is-visible");
+      }
+    };
+
+    toggleBackToTop();
+    window.addEventListener("scroll", toggleBackToTop, { passive: true });
+  }
 })();
